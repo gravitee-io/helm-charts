@@ -2,6 +2,9 @@ suite: Test deployment and configmap with a volumeMount named config defined
 templates:
   - "api/api-deployment.yaml"
   - "api/api-configmap.yaml"
+set:
+  api:
+    existingSecret: cockpit-secrets
 tests:
   - it: Should NOT generate api-configmap.yaml
     template: api/api-configmap.yaml

@@ -2,6 +2,11 @@
 
 This file documents all notable changes to [Gravitee.io Cockpit](https://github.com/gravitee-io/helm-charts/tree/master/cockpit) Helm Chart. The release numbering uses [semantic versioning](http://semver.org).
 
+### 3.0.0
+
+- [X] BREAKING CHANGE: `jwt.secret` and `certificates.secret` are no longer rendered in the ConfigMap and have no default value. Provide them with `api.existingSecret`, or with `gravitee_jwt_secret` and `gravitee_certificates_secret` in `api.env`, not both: the rendering fails otherwise. If an installation used the default `certificates.secret`, re-encrypt its keystore passwords before changing it. Generate a new random value for `jwt_secret`, don't reuse the previous default.
+- [X] Remove `api.platform.admin.password`, which Cockpit no longer reads
+
 ### 2.2.0
 
 - [X] Expose optional customer-management API on port 8065 (opt-in via `api.customerManagement.enabled`)
