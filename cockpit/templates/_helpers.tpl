@@ -328,3 +328,43 @@ Usage:
 {{- end }}
 {{- end }}
 {{- end }}
+
+{{/*
+Fails the rendering when the API secrets come from nowhere, or from both api.existingSecret and api.env.
+Skipped when the configuration is external or api.deployment.envFrom is set, as both may carry them.
+*/}}
+{{- define "api.secretsCheck" -}}
+{{- if not (or (include "api.externalConfig" .) .Values.api.deployment.envFrom) -}}
+{{- $names := list -}}
+{{- range (.Values.api.env | default .Values.api.deployment.extraEnvs) -}}
+{{- $names = append $names .name -}}
+{{- end -}}
+{{- $hasJwt := has "gravitee_jwt_secret" $names -}}
+{{- $hasCertificates := has "gravitee_certificates_secret" $names -}}
+{{- $inEnv := and $hasJwt $hasCertificates -}}
+{{- $anyInEnv := or $hasJwt $hasCertificates -}}
+{{- if and .Values.api.existingSecret $anyInEnv -}}
+{{- fail "set the API secrets with api.existingSecret or api.env, not both" -}}
+{{- else if not (or .Values.api.existingSecret $inEnv) -}}
+{{- fail "api.existingSecret is required: the name of a Secret with the keys jwt_secret and certificates_secret" -}}
+{{- end -}}
+{{- end -}}
+{{- end -}}
+
+{{/*
+Environment variables read from the existing Secret, when api.existingSecret is set
+*/}}
+{{- define "api.secretsEnv" -}}
+{{- if .Values.api.existingSecret -}}
+- name: gravitee_jwt_secret
+  valueFrom:
+    secretKeyRef:
+      name: {{ .Values.api.existingSecret | quote }}
+      key: jwt_secret
+- name: gravitee_certificates_secret
+  valueFrom:
+    secretKeyRef:
+      name: {{ .Values.api.existingSecret | quote }}
+      key: certificates_secret
+{{- end -}}
+{{- end -}}
