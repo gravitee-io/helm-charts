@@ -3,7 +3,7 @@ name: cockpit
 # When the version is modified, make sure the artifacthub.io/changes list is updated
 # Also update CHANGELOG.md
 version: 3.0.0
-appVersion: 4.69.0
+appVersion: 4.76.5
 description: Official Gravitee.io Helm chart for Cockpit
 home: https://gravitee.io
 sources:
@@ -23,3 +23,4 @@ annotations:
   artifacthub.io/changes: |
     - "BREAKING CHANGE: remove api.jwt.secret and the default certificates.secret, use api.existingSecret"
     - Remove the unused api.platform.admin.password
+    - Use Cockpit 4.76.5 by default, which refuses to start without these secrets
