@@ -6,6 +6,7 @@ This file documents all notable changes to [Gravitee.io Cockpit](https://github.
 
 - [X] BREAKING CHANGE: `jwt.secret` and `certificates.secret` are no longer rendered in the ConfigMap and have no default value. Provide them with `api.existingSecret`, or with `gravitee_jwt_secret` and `gravitee_certificates_secret` in `api.env`, not both: the rendering fails otherwise. If an installation used the default `certificates.secret`, re-encrypt its keystore passwords before changing it. Generate a new random value for `jwt_secret`, don't reuse the previous default.
 - [X] Remove `api.platform.admin.password`, which Cockpit no longer reads
+- [X] Use Cockpit 4.76.5 by default. It refuses to start without these secrets, so use 4.76.5 or later with this chart
 
 ### 2.2.0
 
