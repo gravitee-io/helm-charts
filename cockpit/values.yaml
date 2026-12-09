@@ -224,6 +224,11 @@ api:
   # https://kubernetes.io/docs/concepts/configuration/pod-priority-preemption/#priorityclass
   priorityClassName: ""
 
+  # Name of an existing Secret with the keys `jwt_secret` (32 bytes or more) and `certificates_secret` (16, 24 or 32 bytes).
+  # Leave it empty if you already set `gravitee_jwt_secret` and `gravitee_certificates_secret` with `api.env`, don't set both.
+  # Pods don't restart when this Secret changes: run `kubectl rollout restart` after a rotation.
+  existingSecret: ""
+
   env: []
   #   - name: ENV_VARIABLE
   #     value: ENV_VARIABLE_VALUE
@@ -243,11 +248,6 @@ api:
   #    type: jks # Supports jks, pkcs12
   #    path: ${gravitee.home}/security/truststore.jks
   #    password: secret
-  jwt:
-    secret: ybbrZDZmjnzWhstP8xv2SQL28AdHuNah
-  platform:
-    admin:
-      password: $2a$10$YCR.gYLmG8TzKSg5TYxdzeJOpMGpEavOCni5sbHukD2qwwZxhuXvO
   http:
     port: 8063
     services:

@@ -132,6 +132,7 @@ $ helm install cockpit-1.0.0.tgz
 | api.customerManagement.service.externalPort | int | `8065` |
 | api.email.notifications | string | `nil` |
 | api.enabled | bool | `true` |
+| api.existingSecret | string | `""` | Secret with the keys jwt_secret and certificates_secret
 | api.http.services.core.http.authentication.password | string | `"adminadmin"` |
 | api.http.services.core.http.host | string | `"localhost"` |
 | api.http.services.core.http.port | int | `18063` |
@@ -156,7 +157,6 @@ $ helm install cockpit-1.0.0.tgz
 | api.initialPlans.small.isDefault | string | `"true"` |
 | api.initialPlans.small.maxEnvs | int | `2` |
 | api.initialPlans.small.name | string | `"Small"` |
-| api.jwt.secret | string | `"ybbrZDZmjnzWhstP8xv2SQL28AdHuNah"` |
 | api.logging.debug | bool | `false` |
 | api.logging.file.enabled | bool | `true` |
 | api.logging.file.encoderPattern | string | `"%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n%n"` |
@@ -166,7 +166,6 @@ $ helm install cockpit-1.0.0.tgz
 | api.logging.stdout.json | boolean | `false` |
 | api.logging.stdout.encoderPattern | string | `"%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} [%mdc] - %msg%n"` |
 | api.name | string | `"api"` |
-| api.platform.admin.password | string | `"$2a$10$YCR.gYLmG8TzKSg5TYxdzeJOpMGpEavOCni5sbHukD2qwwZxhuXvO"` |
 | api.reCaptcha.enabled | bool | `false` |
 | api.reloadOnConfigChange | bool | `true` |
 | api.replicaCount | int | `1` |

@@ -2,6 +2,9 @@ suite: Cockpit - API - deployment config
 templates:
   - "api/api-deployment.yaml"
   - "api/api-configmap.yaml"
+set:
+  api:
+    existingSecret: cockpit-secrets
 tests:
   - it: should generate nothing when api is disabled
     template: api/api-deployment.yaml
@@ -69,7 +72,7 @@ tests:
           value:
             annotations:
               chaos.alpha.kubernetes.io/enabled: "false"
-              checksum/config: dd76a47453ecaee810476a0c5e3a3641ff223f2f5d029550bb169df5f80be960
+              checksum/config: c33b6cce8e545a0b0a3ee0c4858feea557247a87a4151190ce05bca082241b46
             labels:
               app.kubernetes.io/component: api
               app.kubernetes.io/instance: my-cockpit
@@ -95,7 +98,17 @@ tests:
                               - api
                       topologyKey: "kubernetes.io/hostname"
             containers:
-            - env: null
+            - env:
+              - name: gravitee_jwt_secret
+                valueFrom:
+                  secretKeyRef:
+                    name: cockpit-secrets
+                    key: jwt_secret
+              - name: gravitee_certificates_secret
+                valueFrom:
+                  secretKeyRef:
+                    name: cockpit-secrets
+                    key: certificates_secret
               envFrom: []
               image: graviteeio/cockpit-management-api:1.0.0-app
               imagePullPolicy: Always
@@ -323,3 +336,143 @@ tests:
           content:
             name: custom-name
             containerPort: 9999
+
+  - it: should read the secrets from the existing secret
+    template: api/api-deployment.yaml
+    set:
+      api:
+        existingSecret: cockpit-secrets
+        env:
+          - name: CUSTOM
+            value: custom
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_jwt_secret
+            valueFrom:
+              secretKeyRef:
+                name: cockpit-secrets
+                key: jwt_secret
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_certificates_secret
+            valueFrom:
+              secretKeyRef:
+                name: cockpit-secrets
+                key: certificates_secret
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: CUSTOM
+            value: custom
+
+  - it: should keep a numeric existing secret name as a string
+    template: api/api-deployment.yaml
+    set:
+      api:
+        existingSecret: "1234"
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_jwt_secret
+            valueFrom:
+              secretKeyRef:
+                name: "1234"
+                key: jwt_secret
+
+  - it: should fail without any source for the secrets
+    template: api/api-deployment.yaml
+    set:
+      api:
+        existingSecret: ""
+    asserts:
+      - failedTemplate:
+          errorMessage: "api.existingSecret is required: the name of a Secret with the keys jwt_secret and certificates_secret"
+
+  - it: should fail when api.env sets only one of the secrets
+    template: api/api-deployment.yaml
+    set:
+      api:
+        existingSecret: ""
+        env:
+          - name: gravitee_jwt_secret
+            value: from-env
+    asserts:
+      - failedTemplate:
+          errorMessage: "api.existingSecret is required: the name of a Secret with the keys jwt_secret and certificates_secret"
+
+  - it: should fail when the secrets are set in both api.existingSecret and api.env
+    template: api/api-deployment.yaml
+    set:
+      api:
+        env:
+          - name: gravitee_jwt_secret
+            value: from-env
+    asserts:
+      - failedTemplate:
+          errorMessage: "set the API secrets with api.existingSecret or api.env, not both"
+
+  - it: should fail when only the certificates secret is set in api.env with an existing secret
+    template: api/api-deployment.yaml
+    set:
+      api:
+        env:
+          - name: gravitee_certificates_secret
+            value: from-env
+    asserts:
+      - failedTemplate:
+          errorMessage: "set the API secrets with api.existingSecret or api.env, not both"
+
+  - it: should read the secrets from api.env without an existing secret
+    template: api/api-deployment.yaml
+    set:
+      api:
+        existingSecret: ""
+        env:
+          - name: gravitee_jwt_secret
+            value: from-env
+          - name: gravitee_certificates_secret
+            value: from-env
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_jwt_secret
+            valueFrom:
+              secretKeyRef:
+                name: cockpit-secrets
+                key: jwt_secret
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_jwt_secret
+            value: from-env
+
+  - it: should not check the secrets when api.deployment.envFrom is set
+    template: api/api-deployment.yaml
+    set:
+      api:
+        existingSecret: ""
+        deployment:
+          envFrom:
+            - secretRef:
+                name: cockpit-env
+    asserts:
+      - isKind:
+          of: Deployment
+
+  - it: should not check the secrets with an external configuration
+    template: api/api-deployment.yaml
+    set:
+      api:
+        existingSecret: ""
+        extraVolumes: |
+          - name: config
+            configMap:
+              name: my-config
+    asserts:
+      - isKind:
+          of: Deployment

@@ -242,6 +242,11 @@ Values {#_values}
 +-----------------+-----------------+-----------------+-----------------+
 | api.enabled     | bool            | `true`          |                 |
 +-----------------+-----------------+-----------------+-----------------+
+| api.ex          | string          | `""`            | Secret with the |
+| istingSecret    |                 |                 | keys jwt_secret |
+|                 |                 |                 | and certificate |
+|                 |                 |                 | s_secret        |
++-----------------+-----------------+-----------------+-----------------+
 | api.ht          | string          | `"adminadmin"`  |                 |
 | tp.services.cor |                 |                 |                 |
 | e.http.authenti |                 |                 |                 |
@@ -337,10 +342,6 @@ Values {#_values}
 | api.initialP    | string          | `"Small"`       |                 |
 | lans.small.name |                 |                 |                 |
 +-----------------+-----------------+-----------------+-----------------+
-| api.jwt.secret  | string          | `"ybbr          |                 |
-|                 |                 | ZDZmjnzWhstP8xv |                 |
-|                 |                 | 2SQL28AdHuNah"` |                 |
-+-----------------+-----------------+-----------------+-----------------+
 | ap              | bool            | `false`         |                 |
 | i.logging.debug |                 |                 |                 |
 +-----------------+-----------------+-----------------+-----------------+
@@ -392,12 +393,6 @@ Values {#_values}
 |                 |                 | %msg%n"`        |                 |
 +-----------------+-----------------+-----------------+-----------------+
 | api.name        | string          | `"api"`         |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| api.platform    | string          | `"$2            |                 |
-| .admin.password |                 | a$10$YCR.gYLmG8 |                 |
-|                 |                 | TzKSg5TYxdzeJOp |                 |
-|                 |                 | MGpEavOCni5sbHu |                 |
-|                 |                 | kD2qwwZxhuXvO"` |                 |
 +-----------------+-----------------+-----------------+-----------------+
 | api.re          | bool            | `false`         |                 |
 | Captcha.enabled |                 |                 |                 |

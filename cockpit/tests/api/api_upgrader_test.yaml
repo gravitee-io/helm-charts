@@ -53,3 +53,44 @@ tests:
       - equal:
           path: metadata.annotations["helm.sh/hook-delete-policy"]
           value: before-hook-creation,hook-succeeded
+
+  - it: should read the secrets from the existing secret
+    template: api/api-upgrader-job.yaml
+    set:
+      api:
+        upgrader: true
+        existingSecret: cockpit-secrets
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_jwt_secret
+            valueFrom:
+              secretKeyRef:
+                name: cockpit-secrets
+                key: jwt_secret
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_certificates_secret
+            valueFrom:
+              secretKeyRef:
+                name: cockpit-secrets
+                key: certificates_secret
+
+  - it: should not set the secrets without an existing secret
+    template: api/api-upgrader-job.yaml
+    set:
+      api:
+        upgrader: true
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_jwt_secret
+          any: true
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: gravitee_certificates_secret
+          any: true

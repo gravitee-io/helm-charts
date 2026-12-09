@@ -1,4 +1,7 @@
 {{- if and (.Values.api.enabled) (not (include "api.externalConfig" .)) -}}
+{{- if (.Values.api.jwt).secret -}}
+{{- fail "api.jwt.secret is no longer supported, use api.existingSecret" -}}
+{{- end -}}
 
 {{- $clusterversion := default "0" .Release.Revision | toString -}}
 {{- if eq $clusterversion "1"  -}}
@@ -221,15 +224,7 @@ data:
 {{ toYaml .Values.api.confluent | indent 6 }}
   {{- end }}
 
-    jwt:
-      secret: {{ .Values.api.jwt.secret }}
-
-    platform:
-      admin:
-        password: {{ .Values.api.platform.admin.password }}
-
     certificates:
-      secret: QdjshTRmurH3YtzFCrYATkSG8H65xwah
       principal: 'EMAILADDRESS=contact@graviteesource.com, CN={accountId}, OU=Cockpit, O=GraviteeSource, L=Lille, ST=France, C=FR'
       expire-after: 31536000
       key:
