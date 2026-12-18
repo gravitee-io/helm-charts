@@ -38674,40 +38674,6 @@ entries:
     version: 3.20.27
   - annotations:
       artifacthub.io/changes: |
-        - 'Added gateway.services.core.http.ssl.keystore.password'
-        - 'fix helm backward compatibility during helm upgrade without `common` field'
-        - 'Added default preStop command on ui and portal'
-    apiVersion: v1
-    appVersion: 3.20.27
-    created: "2026-12-18T17:54:08.631129845Z"
-    dependencies:
-    - condition: elasticsearch.enabled
-      name: elasticsearch
-      repository: https://charts.bitnami.com/bitnami
-      version: ^19.10.3
-    - condition: mongodb.enabled
-      name: mongodb
-      repository: https://charts.bitnami.com/bitnami
-      version: ^13.15.4
-    description: Official Gravitee.io Helm chart for API Management
-    digest: b6022a8d060bd45456df698947f9a61cf486b573a6dbe9c1374cc4ab7873770f
-    home: https://gravitee.io
-    icon: https://avatars2.githubusercontent.com/u/12655666?s=200&v=4
-    keywords:
-    - gravitee.io
-    - gravitee
-    - graviteeio
-    - API
-    - API Management
-    kubeVersion: '>=1.14.0-0'
-    name: apim
-    sources:
-    - https://github.com/gravitee-io
-    urls:
-    - https://helm.gravitee.io/helm/apim/apim-3.20.27.tgz
-    version: 3.20.27
-  - annotations:
-      artifacthub.io/changes: |
         - Add networkPolicy
     apiVersion: v1
     appVersion: 3.20.26
@@ -81104,7 +81070,7 @@ entries:
   gko:
   - apiVersion: v2
     appVersion: 4.14.12
-    created: "2026-12-18T17:54:43.702898602Z"
+    created: "2026-12-18T18:20:28.945718231Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 481f4019df3d1272f69ce81d0f3086f19dc72e94f2a543bdf94d1281ed301144
     home: https://gravitee.io
@@ -81124,7 +81090,7 @@ entries:
     version: 4.14.12
   - apiVersion: v2
     appVersion: 4.14.11
-    created: "2026-12-18T17:54:43.701342925Z"
+    created: "2026-12-18T18:20:28.944667814Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 9b9023ec013846f8fa46d5ce3b6c713c145b8ae79f90f64b0dcdb504e3999819
     home: https://gravitee.io
@@ -81144,7 +81110,7 @@ entries:
     version: 4.14.11
   - apiVersion: v2
     appVersion: 4.14.10
-    created: "2026-12-18T17:54:43.699835167Z"
+    created: "2026-12-18T18:20:28.943569685Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3b63731fe3e264010174c6939cc8b90fd79343681637a14aeb433466ade0ac4f
     home: https://gravitee.io
@@ -81164,7 +81130,7 @@ entries:
     version: 4.14.10
   - apiVersion: v2
     appVersion: 4.14.9
-    created: "2026-12-18T17:54:43.720432398Z"
+    created: "2026-12-18T18:20:28.956169793Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2b6d7d62ea817fc2e9764eedd6673c7e39a20e9334f1e8951e6cd8b10bd63a25
     home: https://gravitee.io
@@ -81184,7 +81150,7 @@ entries:
     version: 4.14.9
   - apiVersion: v2
     appVersion: 4.14.8
-    created: "2026-12-18T17:54:43.718905575Z"
+    created: "2026-12-18T18:20:28.955051134Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1fbe67641fd11ea5b36bf1f75eef774bef3c11af4fd35fe127280f03c649c4d9
     home: https://gravitee.io
@@ -81204,7 +81170,7 @@ entries:
     version: 4.14.8
   - apiVersion: v2
     appVersion: 4.14.7
-    created: "2026-12-18T17:54:43.717158889Z"
+    created: "2026-12-18T18:20:28.953553089Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e033bfa394f8aad9f60fb8644984b5b17194500c90d564687d67607232682310
     home: https://gravitee.io
@@ -81224,7 +81190,7 @@ entries:
     version: 4.14.7
   - apiVersion: v2
     appVersion: 4.14.6
-    created: "2026-12-18T17:54:43.715671634Z"
+    created: "2026-12-18T18:20:28.951957801Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a92f9639abaaab5af7a13733643997f79655e08248c40ab013546d228a5dc4fd
     home: https://gravitee.io
@@ -81244,7 +81210,7 @@ entries:
     version: 4.14.6
   - apiVersion: v2
     appVersion: 4.14.5
-    created: "2026-12-18T17:54:43.709816479Z"
+    created: "2026-12-18T18:20:28.950871675Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fe5899c1b7d74303aa2f27d4ef9aad1287c9df12fbc91b4324629717e02d0800
     home: https://gravitee.io
@@ -81264,7 +81230,7 @@ entries:
     version: 4.14.5
   - apiVersion: v2
     appVersion: 4.14.4
-    created: "2026-12-18T17:54:43.707558685Z"
+    created: "2026-12-18T18:20:28.949780745Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6b7e0912d0804b415df26f1b5559a2c3d6f91cfd2646dd48219d99b04cf7c4f7
     home: https://gravitee.io
@@ -81284,7 +81250,7 @@ entries:
     version: 4.14.4
   - apiVersion: v2
     appVersion: 4.14.3
-    created: "2026-12-18T17:54:43.705885925Z"
+    created: "2026-12-18T18:20:28.94867103Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c4626444e813cf100f1b88ee31124b9fafa80bb2f623c50fd169de117444f262
     home: https://gravitee.io
@@ -81304,7 +81270,7 @@ entries:
     version: 4.14.3
   - apiVersion: v2
     appVersion: 4.14.2
-    created: "2026-12-18T17:54:43.704393089Z"
+    created: "2026-12-18T18:20:28.946980684Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f43e69a450d94de180bdefd2f23e583a774f75aa034419cea883b59cae8b06a7
     home: https://gravitee.io
@@ -81324,7 +81290,7 @@ entries:
     version: 4.14.2
   - apiVersion: v2
     appVersion: 4.14.1
-    created: "2026-12-18T17:54:43.698308651Z"
+    created: "2026-12-18T18:20:28.942462157Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 82b34e5319d5fcb3d30376fb908c2863086fadb003825c9f1b1e5ba2054e133c
     home: https://gravitee.io
@@ -81344,7 +81310,7 @@ entries:
     version: 4.14.1
   - apiVersion: v2
     appVersion: 4.14.0
-    created: "2026-12-18T17:54:43.69687221Z"
+    created: "2026-12-18T18:20:28.940583633Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 44b13e8a1e1f2c6141c654d3f841169a1ee1429464a225a91cedf4ba0950b17f
     home: https://gravitee.io
@@ -81364,7 +81330,7 @@ entries:
     version: 4.14.0
   - apiVersion: v2
     appVersion: 4.13.23
-    created: "2026-12-18T17:54:43.679662137Z"
+    created: "2026-12-18T18:20:28.931504885Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8c41e2e1ecc9bc6a2a17d36650d3e1599ff4f94655b8322e3406ddc10de27ab9
     home: https://gravitee.io
@@ -81384,7 +81350,7 @@ entries:
     version: 4.13.23
   - apiVersion: v2
     appVersion: 4.13.22
-    created: "2026-12-18T17:54:43.677254997Z"
+    created: "2026-12-18T18:20:28.930448Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 39438f080f16512352df1936ad99a6981ae1ad12bf667ab3ebddc28ef6ec5baa
     home: https://gravitee.io
@@ -81404,7 +81370,7 @@ entries:
     version: 4.13.22
   - apiVersion: v2
     appVersion: 4.13.21
-    created: "2026-12-18T17:54:43.674867564Z"
+    created: "2026-12-18T18:20:28.928604384Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 112c1420b31683244a1bba96ec4986aabbc24dc32bcece15f0d546688b187268
     home: https://gravitee.io
@@ -81424,7 +81390,7 @@ entries:
     version: 4.13.21
   - apiVersion: v2
     appVersion: 4.13.20
-    created: "2026-12-18T17:54:43.672474772Z"
+    created: "2026-12-18T18:20:28.927521644Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1371b2c2a543cf6e45a47aa436d1c26b6e882e02c4d35aa19008ffdecb697237
     home: https://gravitee.io
@@ -81444,7 +81410,7 @@ entries:
     version: 4.13.20
   - apiVersion: v2
     appVersion: 4.13.19
-    created: "2026-12-18T17:54:43.667758673Z"
+    created: "2026-12-18T18:20:28.925476894Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2fed3fa35a55585f42566593cf265ebc5a3be3395f1a347455162fef6b22f407
     home: https://gravitee.io
@@ -81464,7 +81430,7 @@ entries:
     version: 4.13.19
   - apiVersion: v2
     appVersion: 4.13.18
-    created: "2026-12-18T17:54:43.665334578Z"
+    created: "2026-12-18T18:20:28.924405992Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3e46a47e70949a83f8c9bddc0ed4ea9eeec5fa187b60decb99dae0e2014cb6b5
     home: https://gravitee.io
@@ -81484,7 +81450,7 @@ entries:
     version: 4.13.18
   - apiVersion: v2
     appVersion: 4.13.17
-    created: "2026-12-18T17:54:43.661914263Z"
+    created: "2026-12-18T18:20:28.922625579Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 696d4f3e5556bb3292d82d00dd527cfa705797949e79e9dc1df8df562833573a
     home: https://gravitee.io
@@ -81504,7 +81470,7 @@ entries:
     version: 4.13.17
   - apiVersion: v2
     appVersion: 4.13.16
-    created: "2026-12-18T17:54:43.659484396Z"
+    created: "2026-12-18T18:20:28.921593333Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 172bfe6765fbd2aa3a8012e8cd83483de353bdac7d34e97ab6b9834394812079
     home: https://gravitee.io
@@ -81524,7 +81490,7 @@ entries:
     version: 4.13.16
   - apiVersion: v2
     appVersion: 4.13.15
-    created: "2026-12-18T17:54:43.656961354Z"
+    created: "2026-12-18T18:20:28.920570582Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 765f413424a15537f7509958dc30182f408c01a8599357a84c9ab987658ef6f1
     home: https://gravitee.io
@@ -81544,7 +81510,7 @@ entries:
     version: 4.13.15
   - apiVersion: v2
     appVersion: 4.13.14
-    created: "2026-12-18T17:54:43.654530668Z"
+    created: "2026-12-18T18:20:28.919511948Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 60f77dfe3310c0f4ac48d50946e590f92c767212fba7138a3c2f434d1a0df904
     home: https://gravitee.io
@@ -81564,7 +81530,7 @@ entries:
     version: 4.13.14
   - apiVersion: v2
     appVersion: 4.13.13
-    created: "2026-12-18T17:54:43.65211047Z"
+    created: "2026-12-18T18:20:28.918419444Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 20cba80d7c533b5d352f2555b88bba1b066621dd89deb8467da2ad3ec0db7779
     home: https://gravitee.io
@@ -81584,7 +81550,7 @@ entries:
     version: 4.13.13
   - apiVersion: v2
     appVersion: 4.13.12
-    created: "2026-12-18T17:54:43.649725073Z"
+    created: "2026-12-18T18:20:28.916614143Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b3519f26934fc7b7df43e0be90f06b1aea673a27ade3213b64e26370445f6628
     home: https://gravitee.io
@@ -81604,7 +81570,7 @@ entries:
     version: 4.13.12
   - apiVersion: v2
     appVersion: 4.13.11
-    created: "2026-12-18T17:54:43.647310504Z"
+    created: "2026-12-18T18:20:28.915551336Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3737fba4a46df278f43095a6d4688a8b1af406a6ccf00cb5ad92d6c29b642c97
     home: https://gravitee.io
@@ -81624,7 +81590,7 @@ entries:
     version: 4.13.11
   - apiVersion: v2
     appVersion: 4.13.10
-    created: "2026-12-18T17:54:43.644875516Z"
+    created: "2026-12-18T18:20:28.914499589Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5ab6b621b0ec523917113e101f4b2aac7e9cfed69df4143e99bf5ec077685b88
     home: https://gravitee.io
@@ -81644,7 +81610,7 @@ entries:
     version: 4.13.10
   - apiVersion: v2
     appVersion: 4.13.9
-    created: "2026-12-18T17:54:43.695442404Z"
+    created: "2026-12-18T18:20:28.939496266Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 246c34b5f522478262f42dbde38a8145da1a9015261d7a11509381d16301b9d1
     home: https://gravitee.io
@@ -81664,7 +81630,7 @@ entries:
     version: 4.13.9
   - apiVersion: v2
     appVersion: 4.13.8
-    created: "2026-12-18T17:54:43.693986381Z"
+    created: "2026-12-18T18:20:28.938485675Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 898175fc0cbb32ab70060f11f8ff6d06967aadfff74ac721e6ef6602770cbae4
     home: https://gravitee.io
@@ -81684,7 +81650,7 @@ entries:
     version: 4.13.8
   - apiVersion: v2
     appVersion: 4.13.7
-    created: "2026-12-18T17:54:43.691429962Z"
+    created: "2026-12-18T18:20:28.937459399Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0c93aa8bf977e77790be399dfe269eff613a642799414a004fe8a727b4e1dd12
     home: https://gravitee.io
@@ -81704,7 +81670,7 @@ entries:
     version: 4.13.7
   - apiVersion: v2
     appVersion: 4.13.6
-    created: "2026-12-18T17:54:43.689057692Z"
+    created: "2026-12-18T18:20:28.936406858Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 701b85c6e24362ced0fd88e9d94cb2f0a50005080338e2f71e0e94a5a574c63e
     home: https://gravitee.io
@@ -81724,7 +81690,7 @@ entries:
     version: 4.13.6
   - apiVersion: v2
     appVersion: 4.13.5
-    created: "2026-12-18T17:54:43.686697671Z"
+    created: "2026-12-18T18:20:28.934545076Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: efdb8e9be50ff7358b03ec1188a5196cfacd8d4393968286857ab51611c400c7
     home: https://gravitee.io
@@ -81744,7 +81710,7 @@ entries:
     version: 4.13.5
   - apiVersion: v2
     appVersion: 4.13.4
-    created: "2026-12-18T17:54:43.684345925Z"
+    created: "2026-12-18T18:20:28.933549907Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8e2ff75a200b3cbedf36b6a08028b4773d2695219536dc0f66b013401e1467fa
     home: https://gravitee.io
@@ -81764,7 +81730,7 @@ entries:
     version: 4.13.4
   - apiVersion: v2
     appVersion: 4.13.3
-    created: "2026-12-18T17:54:43.681979464Z"
+    created: "2026-12-18T18:20:28.932538958Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 897b7bc7f890cee9a11c19291b18a63a3775cd73dc4cf8342f00f446dd34fb87
     home: https://gravitee.io
@@ -81784,7 +81750,7 @@ entries:
     version: 4.13.3
   - apiVersion: v2
     appVersion: 4.13.2
-    created: "2026-12-18T17:54:43.670058353Z"
+    created: "2026-12-18T18:20:28.926499262Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ae76f9e7fdb2b45a8deba25ebc369991fac78eca5e6a81139168cba54e807a74
     home: https://gravitee.io
@@ -81804,7 +81770,7 @@ entries:
     version: 4.13.2
   - apiVersion: v2
     appVersion: 4.13.1
-    created: "2026-12-18T17:54:43.642447574Z"
+    created: "2026-12-18T18:20:28.913446838Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d9da618719ac09cbdefdfef76c727ac3717496250a6355531bd6e34b72d4a52c
     home: https://gravitee.io
@@ -81824,7 +81790,7 @@ entries:
     version: 4.13.1
   - apiVersion: v2
     appVersion: 4.13.0
-    created: "2026-12-18T17:54:43.640039309Z"
+    created: "2026-12-18T18:20:28.912330556Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 163f1ed6ada1f470dc8950780ebcfb9a725b6bbe74e42c91edfeefde50bfa959
     home: https://gravitee.io
@@ -81844,7 +81810,7 @@ entries:
     version: 4.13.0
   - apiVersion: v2
     appVersion: 4.12.44
-    created: "2026-12-18T17:54:43.625834458Z"
+    created: "2026-12-18T18:20:28.905929576Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c7cd5242c551a3aa2b87e694af6f9d35130ffd6b4b94790b47130dcde1e30718
     home: https://gravitee.io
@@ -81864,7 +81830,7 @@ entries:
     version: 4.12.44
   - apiVersion: v2
     appVersion: 4.12.43
-    created: "2026-12-18T17:54:43.623648226Z"
+    created: "2026-12-18T18:20:28.904086823Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 9a6b9d83c69b137fe89f3752f724bad0d67b94453a7cb3844b209e87bdf5848d
     home: https://gravitee.io
@@ -81884,7 +81850,7 @@ entries:
     version: 4.12.43
   - apiVersion: v2
     appVersion: 4.12.42
-    created: "2026-12-18T17:54:43.621565304Z"
+    created: "2026-12-18T18:20:28.903077577Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f032ecb7490217eafeb0c70ca86a7fc7ee0182abccd163d7033ac7fb11621e4d
     home: https://gravitee.io
@@ -81904,7 +81870,7 @@ entries:
     version: 4.12.42
   - apiVersion: v2
     appVersion: 4.12.41
-    created: "2026-12-18T17:54:43.619542604Z"
+    created: "2026-12-18T18:20:28.902106372Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3e5b9c11f3b32975f134a32f9ceab4e4788a4811fb034705d2ba45b91283e506
     home: https://gravitee.io
@@ -81924,7 +81890,7 @@ entries:
     version: 4.12.41
   - apiVersion: v2
     appVersion: 4.12.40
-    created: "2026-12-18T17:54:43.617269809Z"
+    created: "2026-12-18T18:20:28.901111659Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 95af6676f0f747dad8b28650961d36681bc7c9f2e07be5ebba03c847f29fd3c3
     home: https://gravitee.io
@@ -81944,7 +81910,7 @@ entries:
     version: 4.12.40
   - apiVersion: v2
     appVersion: 4.12.39
-    created: "2026-12-18T17:54:43.612847481Z"
+    created: "2026-12-18T18:20:28.898167645Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: bfca6677ad69fe3ff0ce75eddb7e34224f0e5ca12bcfd85ca988e2e30c415b08
     home: https://gravitee.io
@@ -81964,7 +81930,7 @@ entries:
     version: 4.12.39
   - apiVersion: v2
     appVersion: 4.12.38
-    created: "2026-12-18T17:54:43.610544796Z"
+    created: "2026-12-18T18:20:28.897178455Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 367a72055428c57b67d81cc5c2bfb185c8d9aff6e69b02ecf78fc16946763951
     home: https://gravitee.io
@@ -81984,7 +81950,7 @@ entries:
     version: 4.12.38
   - apiVersion: v2
     appVersion: 4.12.37
-    created: "2026-12-18T17:54:43.608287494Z"
+    created: "2026-12-18T18:20:28.89618924Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: eef3d75dd70e012cf3c1cf9f2799a5e240d83ddecf454d8e4c57e19bd9fbe4c4
     home: https://gravitee.io
@@ -82004,7 +81970,7 @@ entries:
     version: 4.12.37
   - apiVersion: v2
     appVersion: 4.12.36
-    created: "2026-12-18T17:54:43.605993722Z"
+    created: "2026-12-18T18:20:28.895200642Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 82555ac1ba9bf623db8f3fa929e88984a406bcc794edcbf7d09c3ba0baabcca2
     home: https://gravitee.io
@@ -82024,7 +81990,7 @@ entries:
     version: 4.12.36
   - apiVersion: v2
     appVersion: 4.12.35
-    created: "2026-12-18T17:54:43.603027882Z"
+    created: "2026-12-18T18:20:28.894154604Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e2334996c31e7583c42151f2c128c43426c6cb62f90294f4c3cb21e57628c0fe
     home: https://gravitee.io
@@ -82044,7 +82010,7 @@ entries:
     version: 4.12.35
   - apiVersion: v2
     appVersion: 4.12.34
-    created: "2026-12-18T17:54:43.60080118Z"
+    created: "2026-12-18T18:20:28.892272452Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d251ebc4a9d6a395cdf11462d13fb0a62c99e449d49c2dc379d9d1c12fd05adb
     home: https://gravitee.io
@@ -82064,7 +82030,7 @@ entries:
     version: 4.12.34
   - apiVersion: v2
     appVersion: 4.12.33
-    created: "2026-12-18T17:54:43.598537198Z"
+    created: "2026-12-18T18:20:28.891278088Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 801a829c1279f584e0141154da95410890f7b1d582cac927d3fa6c6890517628
     home: https://gravitee.io
@@ -82084,7 +82050,7 @@ entries:
     version: 4.12.33
   - apiVersion: v2
     appVersion: 4.12.32
-    created: "2026-12-18T17:54:43.596284064Z"
+    created: "2026-12-18T18:20:28.890268801Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: dd662784c3be9f0a24f8268370de626eb038696585c6ab49d4c0d09b9cae298b
     home: https://gravitee.io
@@ -82104,7 +82070,7 @@ entries:
     version: 4.12.32
   - apiVersion: v2
     appVersion: 4.12.31
-    created: "2026-12-18T17:54:43.594059848Z"
+    created: "2026-12-18T18:20:28.889267032Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b6a00eff4d66979900b6fc7f84d13ec7a561286d31b4d204bbb761220d088422
     home: https://gravitee.io
@@ -82124,7 +82090,7 @@ entries:
     version: 4.12.31
   - apiVersion: v2
     appVersion: 4.12.30
-    created: "2026-12-18T17:54:43.591849285Z"
+    created: "2026-12-18T18:20:28.888249301Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: dfd6de2f69a75d16098c79422e8f5ab35a4afa090ca493669c626ead9e6db1c7
     home: https://gravitee.io
@@ -82144,7 +82110,7 @@ entries:
     version: 4.12.30
   - apiVersion: v2
     appVersion: 4.12.29
-    created: "2026-12-18T17:54:43.588245521Z"
+    created: "2026-12-18T18:20:28.885445777Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b4b60ae5b97bb2a8466450d3ac9eabdf3c2d09b14b8baa420158b91c0ee8eca0
     home: https://gravitee.io
@@ -82164,7 +82130,7 @@ entries:
     version: 4.12.29
   - apiVersion: v2
     appVersion: 4.12.28
-    created: "2026-12-18T17:54:43.58631816Z"
+    created: "2026-12-18T18:20:28.88448726Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6183fb8941b859932832d48a361ca003ead2a1545b16bc8807b62c2e3b81ab0b
     home: https://gravitee.io
@@ -82184,7 +82150,7 @@ entries:
     version: 4.12.28
   - apiVersion: v2
     appVersion: 4.12.27
-    created: "2026-12-18T17:54:43.584970121Z"
+    created: "2026-12-18T18:20:28.883481045Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fcf9fed7e4d82080644f9b5eb9bfc118101fedbd4d21ef5ce00b58c68877434e
     home: https://gravitee.io
@@ -82204,7 +82170,7 @@ entries:
     version: 4.12.27
   - apiVersion: v2
     appVersion: 4.12.26
-    created: "2026-12-18T17:54:43.583633376Z"
+    created: "2026-12-18T18:20:28.882422192Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1521cd4b0ab366c41edad3962988fafffcd103d91044e4ca3265a4014721e3c9
     home: https://gravitee.io
@@ -82224,7 +82190,7 @@ entries:
     version: 4.12.26
   - apiVersion: v2
     appVersion: 4.12.25
-    created: "2026-12-18T17:54:43.582082899Z"
+    created: "2026-12-18T18:20:28.880662234Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a587881333fe3e63d73aeab62d743072344acf9f32bfe2d14f8f5e8eea2960e0
     home: https://gravitee.io
@@ -82244,7 +82210,7 @@ entries:
     version: 4.12.25
   - apiVersion: v2
     appVersion: 4.12.24
-    created: "2026-12-18T17:54:43.580742341Z"
+    created: "2026-12-18T18:20:28.879702345Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: daf838f82e41fdc9c40b73a57edec9b64e8172b8a24af0a770016bdd9f3a2637
     home: https://gravitee.io
@@ -82264,7 +82230,7 @@ entries:
     version: 4.12.24
   - apiVersion: v2
     appVersion: 4.12.23
-    created: "2026-12-18T17:54:43.577720748Z"
+    created: "2026-12-18T18:20:28.878741558Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d40fb9012725cd3bf7e6674dfed4a7761dbdfed1fb56bb3038d594d47a231ad9
     home: https://gravitee.io
@@ -82284,7 +82250,7 @@ entries:
     version: 4.12.23
   - apiVersion: v2
     appVersion: 4.12.22
-    created: "2026-12-18T17:54:43.575529437Z"
+    created: "2026-12-18T18:20:28.877791805Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7049440b7432d2b2a8306d4f97cec27f62122c4f33ade74b962cbf25e0bd5eca
     home: https://gravitee.io
@@ -82304,7 +82270,7 @@ entries:
     version: 4.12.22
   - apiVersion: v2
     appVersion: 4.12.21
-    created: "2026-12-18T17:54:43.573393522Z"
+    created: "2026-12-18T18:20:28.876845598Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b799ca8ddfbe387c07aeb5f549d26e85cb9c2700c3512b8277e98f8e56715125
     home: https://gravitee.io
@@ -82324,7 +82290,7 @@ entries:
     version: 4.12.21
   - apiVersion: v2
     appVersion: 4.12.20
-    created: "2026-12-18T17:54:43.5711977Z"
+    created: "2026-12-18T18:20:28.87584241Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d43d330e6ad4da633c45fee5187fea1117dcdfa16d9de22805d34cccdbd90c56
     home: https://gravitee.io
@@ -82344,7 +82310,7 @@ entries:
     version: 4.12.20
   - apiVersion: v2
     appVersion: 4.12.19
-    created: "2026-12-18T17:54:43.566833862Z"
+    created: "2026-12-18T18:20:28.873129036Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 59a1400426d541061b7c224583afc695f444b2cf28d56f644e4c4d01569d3407
     home: https://gravitee.io
@@ -82364,7 +82330,7 @@ entries:
     version: 4.12.19
   - apiVersion: v2
     appVersion: 4.12.18
-    created: "2026-12-18T17:54:43.564644803Z"
+    created: "2026-12-18T18:20:28.872166694Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fc9013e0b020a1a4535c8fba39c7bcc61713247183c1acb7370cf3f4a468a026
     home: https://gravitee.io
@@ -82384,7 +82350,7 @@ entries:
     version: 4.12.18
   - apiVersion: v2
     appVersion: 4.12.17
-    created: "2026-12-18T17:54:43.562450644Z"
+    created: "2026-12-18T18:20:28.87115045Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3f4fcffc7769b9e8196121e2c64eb4e56bc13e301399dee0a3404165cae3f546
     home: https://gravitee.io
@@ -82404,7 +82370,7 @@ entries:
     version: 4.12.17
   - apiVersion: v2
     appVersion: 4.12.16
-    created: "2026-12-18T17:54:43.560237755Z"
+    created: "2026-12-18T18:20:28.870165947Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: df766dae5e559df90e978b5fb356d2f042ca7bfd122e5a2f07928d7913a8e2b6
     home: https://gravitee.io
@@ -82424,7 +82390,7 @@ entries:
     version: 4.12.16
   - apiVersion: v2
     appVersion: 4.12.15
-    created: "2026-12-18T17:54:43.558030468Z"
+    created: "2026-12-18T18:20:28.868272154Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3b10b8c9c105a5a5e4cfb3547452e9209bb7b4dd28c10f8b8a0a1902dd62c17a
     home: https://gravitee.io
@@ -82444,7 +82410,7 @@ entries:
     version: 4.12.15
   - apiVersion: v2
     appVersion: 4.12.14
-    created: "2026-12-18T17:54:43.555803952Z"
+    created: "2026-12-18T18:20:28.867288246Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1426f921433025e9974895258ac1e71253a8b342b002a179289245a6ab6799e8
     home: https://gravitee.io
@@ -82464,7 +82430,7 @@ entries:
     version: 4.12.14
   - apiVersion: v2
     appVersion: 4.12.13
-    created: "2026-12-18T17:54:43.553587306Z"
+    created: "2026-12-18T18:20:28.866346986Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ecfe7dc01ec1c576e50d775b20bc6fbeb5890797cb08b2a5aacba3e869f019f1
     home: https://gravitee.io
@@ -82484,7 +82450,7 @@ entries:
     version: 4.12.13
   - apiVersion: v2
     appVersion: 4.12.12
-    created: "2026-12-18T17:54:43.551362599Z"
+    created: "2026-12-18T18:20:28.865404761Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 045c7cd2158cc5191113f0bb4592783538dd67a9a5af634f5377270a06fdaf46
     home: https://gravitee.io
@@ -82504,7 +82470,7 @@ entries:
     version: 4.12.12
   - apiVersion: v2
     appVersion: 4.12.11
-    created: "2026-12-18T17:54:43.548550375Z"
+    created: "2026-12-18T18:20:28.864454083Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ce489985e9609a2bb077884e46eb686fca60782657c475f7233a50a78dff134c
     home: https://gravitee.io
@@ -82524,7 +82490,7 @@ entries:
     version: 4.12.11
   - apiVersion: v2
     appVersion: 4.12.10
-    created: "2026-12-18T17:54:43.547219415Z"
+    created: "2026-12-18T18:20:28.8627422Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: cec70bedd201148e8b262f8a325a0a9f07a43f0ddc2f4724f3223406f6c995a2
     home: https://gravitee.io
@@ -82544,7 +82510,7 @@ entries:
     version: 4.12.10
   - apiVersion: v2
     appVersion: 4.12.9
-    created: "2026-12-18T17:54:43.637652785Z"
+    created: "2026-12-18T18:20:28.910590713Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: bea0dde4dad087ab4f2623015d8ed5542762f73c1c7325fb2ddd4d97b6526894
     home: https://gravitee.io
@@ -82564,7 +82530,7 @@ entries:
     version: 4.12.9
   - apiVersion: v2
     appVersion: 4.12.8
-    created: "2026-12-18T17:54:43.63512414Z"
+    created: "2026-12-18T18:20:28.909679259Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b58f888c0f5931ee56a4e96fd4d057ec86e9b155e0abc1094d1d2d9bc530760b
     home: https://gravitee.io
@@ -82584,7 +82550,7 @@ entries:
     version: 4.12.8
   - apiVersion: v2
     appVersion: 4.12.7
-    created: "2026-12-18T17:54:43.632076107Z"
+    created: "2026-12-18T18:20:28.908742218Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 38bea01d514589055d0999b2fa2f15a7e43b247c40afe981a7c15b104c76fb0a
     home: https://gravitee.io
@@ -82604,7 +82570,7 @@ entries:
     version: 4.12.7
   - apiVersion: v2
     appVersion: 4.12.6
-    created: "2026-12-18T17:54:43.630074808Z"
+    created: "2026-12-18T18:20:28.907813171Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1fbec7fd35719d2b79558f3d447def89b305987a661e4bcee588deefcf3dd5ec
     home: https://gravitee.io
@@ -82624,7 +82590,7 @@ entries:
     version: 4.12.6
   - apiVersion: v2
     appVersion: 4.12.5
-    created: "2026-12-18T17:54:43.628059491Z"
+    created: "2026-12-18T18:20:28.906897007Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e98ccd509924e4e7ab2a1da1f6d7e851162de22eb608bd6668b55252c7564239
     home: https://gravitee.io
@@ -82644,7 +82610,7 @@ entries:
     version: 4.12.5
   - apiVersion: v2
     appVersion: 4.12.4
-    created: "2026-12-18T17:54:43.61503706Z"
+    created: "2026-12-18T18:20:28.900063378Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f920b7a7e3106e664fe0cb1518dfc5546aef2586968b80a163529b9014a7fad5
     home: https://gravitee.io
@@ -82664,7 +82630,7 @@ entries:
     version: 4.12.4
   - apiVersion: v2
     appVersion: 4.12.3
-    created: "2026-12-18T17:54:43.589791482Z"
+    created: "2026-12-18T18:20:28.886385039Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1d7f08eec4ebe01a4bbe3dbb924d4d743d676c84699483afed35407453b98f9a
     home: https://gravitee.io
@@ -82684,7 +82650,7 @@ entries:
     version: 4.12.3
   - apiVersion: v2
     appVersion: 4.12.2
-    created: "2026-12-18T17:54:43.56898215Z"
+    created: "2026-12-18T18:20:28.874057721Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: aed114cd4339c894ebce9cff65b7c167abd7f6cdefca02a2937ac29754764284
     home: https://gravitee.io
@@ -82704,7 +82670,7 @@ entries:
     version: 4.12.2
   - apiVersion: v2
     appVersion: 4.12.1
-    created: "2026-12-18T17:54:43.545715636Z"
+    created: "2026-12-18T18:20:28.861803585Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b69b5790616a72c6ebaf47dea558538638d156af942bfc6170eae56bdd6572e3
     home: https://gravitee.io
@@ -82724,7 +82690,7 @@ entries:
     version: 4.12.1
   - apiVersion: v2
     appVersion: 4.12.0
-    created: "2026-12-18T17:54:43.543772242Z"
+    created: "2026-12-18T18:20:28.860897883Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b394a727901e41de6ae226bdb0925ed0dc32e770d8fa0f0df35c84319c440434
     home: https://gravitee.io
@@ -82744,7 +82710,7 @@ entries:
     version: 4.12.0
   - apiVersion: v2
     appVersion: 4.11.50
-    created: "2026-12-18T17:54:43.536329869Z"
+    created: "2026-12-18T18:20:28.85534531Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2abeb73a80646e31d18dc5dd4b8f4831bd13d5a489d76424fc21ea88f48a0d64
     home: https://gravitee.io
@@ -82764,7 +82730,7 @@ entries:
     version: 4.11.50
   - apiVersion: v2
     appVersion: 4.11.49
-    created: "2026-12-18T17:54:43.534981032Z"
+    created: "2026-12-18T18:20:28.854407763Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f6dc9b01ad7c5f0669375ddc1c7e1810f1b09f49366eebba1e80afe14b65febf
     home: https://gravitee.io
@@ -82784,7 +82750,7 @@ entries:
     version: 4.11.49
   - apiVersion: v2
     appVersion: 4.11.48
-    created: "2026-12-18T17:54:43.533657045Z"
+    created: "2026-12-18T18:20:28.853423238Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e1b8ee86151314004e15b024fb6503309f0c858b2787552e9e347453696020a6
     home: https://gravitee.io
@@ -82804,7 +82770,7 @@ entries:
     version: 4.11.48
   - apiVersion: v2
     appVersion: 4.11.47
-    created: "2026-12-18T17:54:43.532316393Z"
+    created: "2026-12-18T18:20:28.852418437Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 50cb11acf20d4f28369cac5b25c4fb2060478e2b40c2735b011be5a90a21afd0
     home: https://gravitee.io
@@ -82824,7 +82790,7 @@ entries:
     version: 4.11.47
   - apiVersion: v2
     appVersion: 4.11.46
-    created: "2026-12-18T17:54:43.530969137Z"
+    created: "2026-12-18T18:20:28.850606004Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5ef780562bce94f4b8022d97966977c78d57da4dee1b92d3468178d776a40935
     home: https://gravitee.io
@@ -82844,7 +82810,7 @@ entries:
     version: 4.11.46
   - apiVersion: v2
     appVersion: 4.11.45
-    created: "2026-12-18T17:54:43.529581313Z"
+    created: "2026-12-18T18:20:28.849644175Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3fc57cb942628627f2d47f4672269f5d1e97c7ed2105cdef9fd4ff1883740a4d
     home: https://gravitee.io
@@ -82864,7 +82830,7 @@ entries:
     version: 4.11.45
   - apiVersion: v2
     appVersion: 4.11.44
-    created: "2026-12-18T17:54:43.52724027Z"
+    created: "2026-12-18T18:20:28.848674748Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 82a258a8c6ae4b2939e33aa3a6e52831bea91bfa13f759b913c1853b596ea3fa
     home: https://gravitee.io
@@ -82884,7 +82850,7 @@ entries:
     version: 4.11.44
   - apiVersion: v2
     appVersion: 4.11.43
-    created: "2026-12-18T17:54:43.525870412Z"
+    created: "2026-12-18T18:20:28.847695353Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0605e7a7766e99a3154d90a83c58402be4e7b1c5f69f1d1527941562df41da83
     home: https://gravitee.io
@@ -82904,7 +82870,7 @@ entries:
     version: 4.11.43
   - apiVersion: v2
     appVersion: 4.11.42
-    created: "2026-12-18T17:54:43.524550581Z"
+    created: "2026-12-18T18:20:28.846718854Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 181a8899857cc76c23d1aa0e3495d27129484123eca69b2849af9446c0e379fa
     home: https://gravitee.io
@@ -82924,7 +82890,7 @@ entries:
     version: 4.11.42
   - apiVersion: v2
     appVersion: 4.11.41
-    created: "2026-12-18T17:54:43.523198363Z"
+    created: "2026-12-18T18:20:28.844953963Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3a6ad4a93e15f10e82e01439d75010f9e017f3f086dac2bd25ebb669a21e2fc2
     home: https://gravitee.io
@@ -82944,7 +82910,7 @@ entries:
     version: 4.11.41
   - apiVersion: v2
     appVersion: 4.11.40
-    created: "2026-12-18T17:54:43.521772183Z"
+    created: "2026-12-18T18:20:28.844018409Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 84909b792c85f1a1f362c2f575326e372ec3d28663ef827fbba47f3f59272ba1
     home: https://gravitee.io
@@ -82964,7 +82930,7 @@ entries:
     version: 4.11.40
   - apiVersion: v2
     appVersion: 4.11.39
-    created: "2026-12-18T17:54:43.518969504Z"
+    created: "2026-12-18T18:20:28.842124946Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5ec54c376df8f927d5c7b1fb6fafb286f026b74fd51f79e63f9a9e556a7169b8
     home: https://gravitee.io
@@ -82984,7 +82950,7 @@ entries:
     version: 4.11.39
   - apiVersion: v2
     appVersion: 4.11.38
-    created: "2026-12-18T17:54:43.517446992Z"
+    created: "2026-12-18T18:20:28.841189583Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 06168806dadb279035eb0a462ae04e73b65ed76bfa188cd74f5be7745a5676e5
     home: https://gravitee.io
@@ -83004,7 +82970,7 @@ entries:
     version: 4.11.38
   - apiVersion: v2
     appVersion: 4.11.37
-    created: "2026-12-18T17:54:43.516107736Z"
+    created: "2026-12-18T18:20:28.840201192Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ec099a389ca1b1ff277468f8da08e37cc567f5f09588591ddeeb38488755b4cb
     home: https://gravitee.io
@@ -83024,7 +82990,7 @@ entries:
     version: 4.11.37
   - apiVersion: v2
     appVersion: 4.11.36
-    created: "2026-12-18T17:54:43.514784741Z"
+    created: "2026-12-18T18:20:28.83848558Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 209e7d347eb470db62d4630ebd9ccf9b6e8ef330e84ca36f6ad453d46a84b2dd
     home: https://gravitee.io
@@ -83044,7 +83010,7 @@ entries:
     version: 4.11.36
   - apiVersion: v2
     appVersion: 4.11.35
-    created: "2026-12-18T17:54:43.513469923Z"
+    created: "2026-12-18T18:20:28.837506618Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 49a07625359a310744012221005fff5f5a2855b3672e601581c171332c8d3783
     home: https://gravitee.io
@@ -83064,7 +83030,7 @@ entries:
     version: 4.11.35
   - apiVersion: v2
     appVersion: 4.11.34
-    created: "2026-12-18T17:54:43.51212569Z"
+    created: "2026-12-18T18:20:28.836558786Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: eb8bc0a504ea72781a0784959722749640d22a0a39ba08e7b655ccb52653c475
     home: https://gravitee.io
@@ -83084,7 +83050,7 @@ entries:
     version: 4.11.34
   - apiVersion: v2
     appVersion: 4.11.33
-    created: "2026-12-18T17:54:43.510476151Z"
+    created: "2026-12-18T18:20:28.83559262Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 07bb83932907e0c32a70e85d177b0e5b4d96aedb850be7b9f331561454208b29
     home: https://gravitee.io
@@ -83104,7 +83070,7 @@ entries:
     version: 4.11.33
   - apiVersion: v2
     appVersion: 4.11.32
-    created: "2026-12-18T17:54:43.508512978Z"
+    created: "2026-12-18T18:20:28.834634827Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 331b0e698785882af5cba017ed4477d125c410e0333257519cf25538c6848a67
     home: https://gravitee.io
@@ -83124,7 +83090,7 @@ entries:
     version: 4.11.32
   - apiVersion: v2
     appVersion: 4.11.31
-    created: "2026-12-18T17:54:43.505395743Z"
+    created: "2026-12-18T18:20:28.833668855Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5ddf2664dfa996883d030913588e972ac759e7f5fa79f5cf3e474a5ce057c718
     home: https://gravitee.io
@@ -83144,7 +83110,7 @@ entries:
     version: 4.11.31
   - apiVersion: v2
     appVersion: 4.11.30
-    created: "2026-12-18T17:54:43.503270791Z"
+    created: "2026-12-18T18:20:28.831842224Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ea21eba1b71b10e21df2d5918c39ae297450a9398edae2b46ea72d48f834edb9
     home: https://gravitee.io
@@ -83164,7 +83130,7 @@ entries:
     version: 4.11.30
   - apiVersion: v2
     appVersion: 4.11.29
-    created: "2026-12-18T17:54:43.499054273Z"
+    created: "2026-12-18T18:20:28.829987133Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d3f18edf7dab4665a6298d783306a36304934620d5247ff23a92607058345fbf
     home: https://gravitee.io
@@ -83184,7 +83150,7 @@ entries:
     version: 4.11.29
   - apiVersion: v2
     appVersion: 4.11.28
-    created: "2026-12-18T17:54:43.496917667Z"
+    created: "2026-12-18T18:20:28.829058199Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1feb2b31b400378cc4583cda6590b7492c96f3232a54146f058f825175bbeb47
     home: https://gravitee.io
@@ -83204,7 +83170,7 @@ entries:
     version: 4.11.28
   - apiVersion: v2
     appVersion: 4.11.27
-    created: "2026-12-18T17:54:43.4947882Z"
+    created: "2026-12-18T18:20:28.828133065Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5d3e7571201de0c3c3949bfeee484785c59cbe80ae4e43addaf33e141d67d74d
     home: https://gravitee.io
@@ -83224,7 +83190,7 @@ entries:
     version: 4.11.27
   - apiVersion: v2
     appVersion: 4.11.26
-    created: "2026-12-18T17:54:43.492683508Z"
+    created: "2026-12-18T18:20:28.827126232Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 28b03efeabc367e4c5cba3cdc9d07316369ef4786cd106f74066f69dab4a540b
     home: https://gravitee.io
@@ -83244,7 +83210,7 @@ entries:
     version: 4.11.26
   - apiVersion: v2
     appVersion: 4.11.25
-    created: "2026-12-18T17:54:43.490567275Z"
+    created: "2026-12-18T18:20:28.825531991Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f62d9870e9098849d335a5f6f7aa0d4fb7c5fe3343fac0f76100a2af6dc2244a
     home: https://gravitee.io
@@ -83264,7 +83230,7 @@ entries:
     version: 4.11.25
   - apiVersion: v2
     appVersion: 4.11.24
-    created: "2026-12-18T17:54:43.488487839Z"
+    created: "2026-12-18T18:20:28.824395675Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2d6087f1c0a777b6b2193a88d5b65ca660463140f56f358b6a47a8022c6370b0
     home: https://gravitee.io
@@ -83284,7 +83250,7 @@ entries:
     version: 4.11.24
   - apiVersion: v2
     appVersion: 4.11.23
-    created: "2026-12-18T17:54:43.486403271Z"
+    created: "2026-12-18T18:20:28.823465861Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c5bd788b4f19bf8e90af26f6da923f46b324dd7e0e006d383ce9448cfb72d7ee
     home: https://gravitee.io
@@ -83304,7 +83270,7 @@ entries:
     version: 4.11.23
   - apiVersion: v2
     appVersion: 4.11.22
-    created: "2026-12-18T17:54:43.484321219Z"
+    created: "2026-12-18T18:20:28.82255214Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 325d2670eb878a93ba1191ea330072b799b02657a67698bcfbcd81ee6b587393
     home: https://gravitee.io
@@ -83324,7 +83290,7 @@ entries:
     version: 4.11.22
   - apiVersion: v2
     appVersion: 4.11.19
-    created: "2026-12-18T17:54:43.480230662Z"
+    created: "2026-12-18T18:20:28.820645675Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a4e336c8c644f04a97b7f25dbdd6004ff2c98a7fe78ef8b3d6748057ef33af29
     home: https://gravitee.io
@@ -83344,7 +83310,7 @@ entries:
     version: 4.11.19
   - apiVersion: v2
     appVersion: 4.11.18
-    created: "2026-12-18T17:54:43.478156645Z"
+    created: "2026-12-18T18:20:28.819012857Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0b53b50abbaa5457f8d331bc305ed237bbf73bd1d55ef8cabd840d5bd4fe549d
     home: https://gravitee.io
@@ -83364,7 +83330,7 @@ entries:
     version: 4.11.18
   - apiVersion: v2
     appVersion: 4.11.17
-    created: "2026-12-18T17:54:43.475440113Z"
+    created: "2026-12-18T18:20:28.817921191Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8380b6db47ffcb3c287e9ac08b3a9d9b42e0138f9355abdb64ce4f494aca28b7
     home: https://gravitee.io
@@ -83384,7 +83350,7 @@ entries:
     version: 4.11.17
   - apiVersion: v2
     appVersion: 4.11.16
-    created: "2026-12-18T17:54:43.474130241Z"
+    created: "2026-12-18T18:20:28.816982478Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 263bdc82f210b71a590c0ff7c912f5a78ba49c02f366c144ad4ee6794ea90769
     home: https://gravitee.io
@@ -83404,7 +83370,7 @@ entries:
     version: 4.11.16
   - apiVersion: v2
     appVersion: 4.11.15
-    created: "2026-12-18T17:54:43.472876047Z"
+    created: "2026-12-18T18:20:28.816013714Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: af5b9c8d283ab51b46968bd090449917202d6d810beb217c9e43074191f072a4
     home: https://gravitee.io
@@ -83424,7 +83390,7 @@ entries:
     version: 4.11.15
   - apiVersion: v2
     appVersion: 4.11.14
-    created: "2026-12-18T17:54:43.471283145Z"
+    created: "2026-12-18T18:20:28.815074846Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3a903daf9a29f0417a4d99311f259f8d4d7ca4970bd01751fdc27ebec593f0bb
     home: https://gravitee.io
@@ -83444,7 +83410,7 @@ entries:
     version: 4.11.14
   - apiVersion: v2
     appVersion: 4.11.13
-    created: "2026-12-18T17:54:43.469387838Z"
+    created: "2026-12-18T18:20:28.81412524Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: dfa7463fc2d7c08a805d04a8777190e196353170cc3c560ced902f12a97f1156
     home: https://gravitee.io
@@ -83464,7 +83430,7 @@ entries:
     version: 4.11.13
   - apiVersion: v2
     appVersion: 4.11.12
-    created: "2026-12-18T17:54:43.467438435Z"
+    created: "2026-12-18T18:20:28.81264651Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 68d05427b2e068474e48f0d84eadaa4da8e54b79d8797392913a2bc126bb0740
     home: https://gravitee.io
@@ -83484,7 +83450,7 @@ entries:
     version: 4.11.12
   - apiVersion: v2
     appVersion: 4.11.11
-    created: "2026-12-18T17:54:43.466079014Z"
+    created: "2026-12-18T18:20:28.811384697Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5f172423b61bfed0d23be3d8276abb3fc65f6885a4a59d70068562cb31560408
     home: https://gravitee.io
@@ -83504,7 +83470,7 @@ entries:
     version: 4.11.11
   - apiVersion: v2
     appVersion: 4.11.10
-    created: "2026-12-18T17:54:43.464780123Z"
+    created: "2026-12-18T18:20:28.810455712Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 27d95280517a63721b74869fa29aba1447c85d69b170ca61573ba9c3e3985bd7
     home: https://gravitee.io
@@ -83524,7 +83490,7 @@ entries:
     version: 4.11.10
   - apiVersion: v2
     appVersion: 4.11.9
-    created: "2026-12-18T17:54:43.541845194Z"
+    created: "2026-12-18T18:20:28.85999005Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6c9e91de9024a6099b8fbe5a457747f6eb1940d4ecda492dcf1345250ef35eab
     home: https://gravitee.io
@@ -83544,7 +83510,7 @@ entries:
     version: 4.11.9
   - apiVersion: v2
     appVersion: 4.11.8
-    created: "2026-12-18T17:54:43.540397881Z"
+    created: "2026-12-18T18:20:28.859095011Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 331a4d5c976f0a538efb7199a2c6f4427c87be4f67d0b3bfa5e879120d389839
     home: https://gravitee.io
@@ -83564,7 +83530,7 @@ entries:
     version: 4.11.8
   - apiVersion: v2
     appVersion: 4.11.7
-    created: "2026-12-18T17:54:43.53907794Z"
+    created: "2026-12-18T18:20:28.858128508Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2639d4c23abf38bf9cd890a57b07cf544116c24c8d324ca8a99acb47002fcb6a
     home: https://gravitee.io
@@ -83584,7 +83550,7 @@ entries:
     version: 4.11.7
   - apiVersion: v2
     appVersion: 4.11.6
-    created: "2026-12-18T17:54:43.537682813Z"
+    created: "2026-12-18T18:20:28.856259879Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4c333917665b752b7a3e34430ea9b8726d8802828b213e78ad53d2ec42b9bb45
     home: https://gravitee.io
@@ -83604,7 +83570,7 @@ entries:
     version: 4.11.6
   - apiVersion: v2
     appVersion: 4.11.4
-    created: "2026-12-18T17:54:43.520424221Z"
+    created: "2026-12-18T18:20:28.843060837Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 62bddf12c54546e2daee80e9ce90401b46e39277f124b884c16a6d57eec1c7e2
     home: https://gravitee.io
@@ -83624,7 +83590,7 @@ entries:
     version: 4.11.4
   - apiVersion: v2
     appVersion: 4.11.3
-    created: "2026-12-18T17:54:43.501166568Z"
+    created: "2026-12-18T18:20:28.830893155Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fbf331b213ff531f4dbdc33bb953dc6942221aa483ce6350bae3689f91fc0344
     home: https://gravitee.io
@@ -83644,7 +83610,7 @@ entries:
     version: 4.11.3
   - apiVersion: v2
     appVersion: 4.11.2
-    created: "2026-12-18T17:54:43.482268741Z"
+    created: "2026-12-18T18:20:28.821618395Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fed855cf2540de4f6195ab030ced4f644e416043f6604cf750a1d2830d56fa97
     home: https://gravitee.io
@@ -83664,7 +83630,7 @@ entries:
     version: 4.11.2
   - apiVersion: v2
     appVersion: 4.11.1
-    created: "2026-12-18T17:54:43.463484153Z"
+    created: "2026-12-18T18:20:28.809521653Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: bea20b28ad1bb8e3db6bd4470e84c2320de08e82b16e9cdedc68b2c1dc2a3d5f
     home: https://gravitee.io
@@ -83684,7 +83650,7 @@ entries:
     version: 4.11.1
   - apiVersion: v2
     appVersion: 4.11.1-alpha-0
-    created: "2026-12-18T17:54:43.4621566Z"
+    created: "2026-12-18T18:20:28.808597448Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b301aafd7217606caf9e0709b443d07bf2ac99aea3c9590fbd0ecd6dfc5fea7d
     home: https://gravitee.io
@@ -83704,7 +83670,7 @@ entries:
     version: 4.11.1-alpha-0
   - apiVersion: v2
     appVersion: 4.11.0
-    created: "2026-12-18T17:54:43.460800849Z"
+    created: "2026-12-18T18:20:28.807612052Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2e755ff44c4267aa49988499694f2bbf267247bb1d6b50b7be09a9ba3de1c63c
     home: https://gravitee.io
@@ -83723,8 +83689,28 @@ entries:
     - https://helm.gravitee.io/helm/gko/gko-4.11.0.tgz
     version: 4.11.0
   - apiVersion: v2
+    appVersion: 4.10.54
+    created: "2026-12-18T18:20:28.79711798Z"
+    description: The Gravitee Kubernetes Operator Helm Chart
+    digest: e4d5528f7b46cc105923b488995eee413b3a55be05e03795e94d3a184345abba
+    home: https://gravitee.io
+    icon: https://avatars2.githubusercontent.com/u/12655666?s=200&v=4
+    keywords:
+    - gravitee.io
+    - kubernetes
+    - operator
+    - API management
+    kubeVersion: '>=1.18.0-0'
+    name: gko
+    sources:
+    - https://github.com/gravitee-io/gravitee-kubernetes-operator
+    type: application
+    urls:
+    - https://helm.gravitee.io/helm/gko/gko-4.10.54.tgz
+    version: 4.10.54
+  - apiVersion: v2
     appVersion: 4.10.53
-    created: "2026-12-18T17:54:43.444773006Z"
+    created: "2026-12-18T18:20:28.796127345Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 543d23ab44652b50d339ccf98ff7246d055f662106fcb82e6db9c61e7c7995b9
     home: https://gravitee.io
@@ -83744,7 +83730,7 @@ entries:
     version: 4.10.53
   - apiVersion: v2
     appVersion: 4.10.52
-    created: "2026-12-18T17:54:43.442604622Z"
+    created: "2026-12-18T18:20:28.795025175Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 00cf4456763cc2e4810cb804f3bbe7d092f0c3c0db0df792e7335964486bbb63
     home: https://gravitee.io
@@ -83764,7 +83750,7 @@ entries:
     version: 4.10.52
   - apiVersion: v2
     appVersion: 4.10.51
-    created: "2026-12-18T17:54:43.440458697Z"
+    created: "2026-12-18T18:20:28.79331703Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 213e586e41ef493709e9322c5b58771a37bcb4265b61bd18678f1c003e3559f2
     home: https://gravitee.io
@@ -83784,7 +83770,7 @@ entries:
     version: 4.10.51
   - apiVersion: v2
     appVersion: 4.10.50
-    created: "2026-12-18T17:54:43.438271448Z"
+    created: "2026-12-18T18:20:28.792349528Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 036bd28fd8e432811ab6f20bdcf766c5199633cdea5000a4b8a43373ee9f86cc
     home: https://gravitee.io
@@ -83804,7 +83790,7 @@ entries:
     version: 4.10.50
   - apiVersion: v2
     appVersion: 4.10.49
-    created: "2026-12-18T17:54:43.4267753Z"
+    created: "2026-12-18T18:20:28.785918008Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fae1a334e07b95d54771f04b4cb4b75bfbb97851d079c00164956d632fd265e3
     home: https://gravitee.io
@@ -83824,7 +83810,7 @@ entries:
     version: 4.10.49
   - apiVersion: v2
     appVersion: 4.10.48
-    created: "2026-12-18T17:54:43.425190288Z"
+    created: "2026-12-18T18:20:28.784959935Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1da6ac45726db2c85ae1311b14be6913653f9d6e083e3179e2bad7f3b34108cf
     home: https://gravitee.io
@@ -83844,7 +83830,7 @@ entries:
     version: 4.10.48
   - apiVersion: v2
     appVersion: 4.10.47
-    created: "2026-12-18T17:54:43.423777361Z"
+    created: "2026-12-18T18:20:28.78392193Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e6fd421fb7b3f8a782d5766fdc8e9199ee1527d14f765a12923f1d430d7aa07a
     home: https://gravitee.io
@@ -83864,7 +83850,7 @@ entries:
     version: 4.10.47
   - apiVersion: v2
     appVersion: 4.10.46
-    created: "2026-12-18T17:54:43.422310175Z"
+    created: "2026-12-18T18:20:28.782583743Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b9d334ab2192a324229ea9b5b77b5ad193da608ea52594fb599473455fb7dd2b
     home: https://gravitee.io
@@ -83884,7 +83870,7 @@ entries:
     version: 4.10.46
   - apiVersion: v2
     appVersion: 4.10.45
-    created: "2026-12-18T17:54:43.420920888Z"
+    created: "2026-12-18T18:20:28.781227794Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a31c8c0389b4f58caf83ba92ca709901e3cd90afd0c98d39888b0d5c69708e87
     home: https://gravitee.io
@@ -83904,7 +83890,7 @@ entries:
     version: 4.10.45
   - apiVersion: v2
     appVersion: 4.10.44
-    created: "2026-12-18T17:54:43.419315362Z"
+    created: "2026-12-18T18:20:28.780179447Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e02acf35067247b4c2642566dec1d126930b793723899c679e0c8c9e1ed9211a
     home: https://gravitee.io
@@ -83924,7 +83910,7 @@ entries:
     version: 4.10.44
   - apiVersion: v2
     appVersion: 4.10.43
-    created: "2026-12-18T17:54:43.417931599Z"
+    created: "2026-12-18T18:20:28.77924094Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1ac3767c2d2f2292b76af0fd510e7489990cfa71c306dcff0e246f8d80beee27
     home: https://gravitee.io
@@ -83944,7 +83930,7 @@ entries:
     version: 4.10.43
   - apiVersion: v2
     appVersion: 4.10.42
-    created: "2026-12-18T17:54:43.416462212Z"
+    created: "2026-12-18T18:20:28.77830652Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 58744f5414f7dbc3aad862fb5120a23d19b6d63ec7b87c8160ec78d9dd271b45
     home: https://gravitee.io
@@ -83964,7 +83950,7 @@ entries:
     version: 4.10.42
   - apiVersion: v2
     appVersion: 4.10.41
-    created: "2026-12-18T17:54:43.415061164Z"
+    created: "2026-12-18T18:20:28.777380284Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e70a82a22f2f7b1e222732fafb42f110c3563ef9ecaec494255bb5c23244d967
     home: https://gravitee.io
@@ -83984,7 +83970,7 @@ entries:
     version: 4.10.41
   - apiVersion: v2
     appVersion: 4.10.40
-    created: "2026-12-18T17:54:43.413624882Z"
+    created: "2026-12-18T18:20:28.776453064Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 33ad20a9776337e647e45c01fd34a747ea57be04492eec8b7e26016a85704faa
     home: https://gravitee.io
@@ -84004,7 +83990,7 @@ entries:
     version: 4.10.40
   - apiVersion: v2
     appVersion: 4.10.39
-    created: "2026-12-18T17:54:43.394527968Z"
+    created: "2026-12-18T18:20:28.763483702Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 87f4caf6eb1e9d231fc30c242b70175ca35a0cdf113d490c793db3e2deff0a78
     home: https://gravitee.io
@@ -84024,7 +84010,7 @@ entries:
     version: 4.10.39
   - apiVersion: v2
     appVersion: 4.10.38
-    created: "2026-12-18T17:54:43.393156234Z"
+    created: "2026-12-18T18:20:28.762570616Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6db62f060ef8add4ddc4f5e6f7e55202f188eef7e8e1714327ffd0fc96e85de8
     home: https://gravitee.io
@@ -84044,7 +84030,7 @@ entries:
     version: 4.10.38
   - apiVersion: v2
     appVersion: 4.10.37
-    created: "2026-12-18T17:54:43.391684854Z"
+    created: "2026-12-18T18:20:28.76165376Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1f0f28e4860942bd96a468982075b8b262ca29cb4bfab9f3ace9efd688c0f909
     home: https://gravitee.io
@@ -84064,7 +84050,7 @@ entries:
     version: 4.10.37
   - apiVersion: v2
     appVersion: 4.10.36
-    created: "2026-12-18T17:54:43.389890841Z"
+    created: "2026-12-18T18:20:28.760727134Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2a2dbbd8133ad4801bd2329a0bb266039bc50839fff1620246e0d8dfffc6abda
     home: https://gravitee.io
@@ -84084,7 +84070,7 @@ entries:
     version: 4.10.36
   - apiVersion: v2
     appVersion: 4.10.35
-    created: "2026-12-18T17:54:43.387913047Z"
+    created: "2026-12-18T18:20:28.759692906Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 062642fc096f27552eb82d6455ccb1e21ba09d4fe294f6bbdee007b387f85a6d
     home: https://gravitee.io
@@ -84104,7 +84090,7 @@ entries:
     version: 4.10.35
   - apiVersion: v2
     appVersion: 4.10.34
-    created: "2026-12-18T17:54:43.386344097Z"
+    created: "2026-12-18T18:20:28.758131991Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c1acd59720b79f901bfbc1d3d3b64100ab56e87b1f8e5d9b8e394417994ba9fc
     home: https://gravitee.io
@@ -84124,7 +84110,7 @@ entries:
     version: 4.10.34
   - apiVersion: v2
     appVersion: 4.10.33
-    created: "2026-12-18T17:54:43.383321157Z"
+    created: "2026-12-18T18:20:28.757052004Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 162b13675eb6e3bdd157c84565796dfc3f4410719676ccad870cdc5a1e8f5a99
     home: https://gravitee.io
@@ -84144,7 +84130,7 @@ entries:
     version: 4.10.33
   - apiVersion: v2
     appVersion: 4.10.32
-    created: "2026-12-18T17:54:43.381133335Z"
+    created: "2026-12-18T18:20:28.756151824Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e35926e7a0d8fa13f862e6b9b3522465c1642fd75b359972db8a817c06c405d0
     home: https://gravitee.io
@@ -84164,7 +84150,7 @@ entries:
     version: 4.10.32
   - apiVersion: v2
     appVersion: 4.10.31
-    created: "2026-12-18T17:54:43.378869848Z"
+    created: "2026-12-18T18:20:28.755214538Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0d942bcdc341ead60c84c475f03883d2d3a5314fb11f1dbbf642f07f4e4eab2a
     home: https://gravitee.io
@@ -84184,7 +84170,7 @@ entries:
     version: 4.10.31
   - apiVersion: v2
     appVersion: 4.10.30
-    created: "2026-12-18T17:54:43.376688021Z"
+    created: "2026-12-18T18:20:28.754301234Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 963fca6a115cc4ef5de2b6590b242e8f7e67918f049047a317f9b45fad93e7a6
     home: https://gravitee.io
@@ -84204,7 +84190,7 @@ entries:
     version: 4.10.30
   - apiVersion: v2
     appVersion: 4.10.29
-    created: "2026-12-18T17:54:43.364948859Z"
+    created: "2026-12-18T18:20:28.747544034Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 804e971533bcc825d170d23bfc487fe325ef85ed3079f8094a9fb80e9e0d9e57
     home: https://gravitee.io
@@ -84224,7 +84210,7 @@ entries:
     version: 4.10.29
   - apiVersion: v2
     appVersion: 4.10.28
-    created: "2026-12-18T17:54:43.362818361Z"
+    created: "2026-12-18T18:20:28.746139309Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f23573396cde0a3fb26c6a0ef22cedffc14003bb9e490ae4b83437bbd89d3742
     home: https://gravitee.io
@@ -84244,7 +84230,7 @@ entries:
     version: 4.10.28
   - apiVersion: v2
     appVersion: 4.10.27
-    created: "2026-12-18T17:54:43.36063919Z"
+    created: "2026-12-18T18:20:28.744963088Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2edeba3a87027b7be2b33d7089fae5246323491fbdf756a71d7296d3d21b371f
     home: https://gravitee.io
@@ -84264,7 +84250,7 @@ entries:
     version: 4.10.27
   - apiVersion: v2
     appVersion: 4.10.26
-    created: "2026-12-18T17:54:43.357801487Z"
+    created: "2026-12-18T18:20:28.744059292Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5681e239e166000f0ea83c23ef6c3c5ea62e3ed876fcd28578bc1deb3c5bef47
     home: https://gravitee.io
@@ -84284,7 +84270,7 @@ entries:
     version: 4.10.26
   - apiVersion: v2
     appVersion: 4.10.25
-    created: "2026-12-18T17:54:43.355702198Z"
+    created: "2026-12-18T18:20:28.743148415Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4f4378c50503159db30edbd4cccc789ac4605d4976cf895aea4781bfe4ff3aca
     home: https://gravitee.io
@@ -84304,7 +84290,7 @@ entries:
     version: 4.10.25
   - apiVersion: v2
     appVersion: 4.10.24
-    created: "2026-12-18T17:54:43.353592051Z"
+    created: "2026-12-18T18:20:28.742157894Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d5209766535f3f09157aeb7d8a6a6d79a855df9429228f01c83831a01191f3f6
     home: https://gravitee.io
@@ -84324,7 +84310,7 @@ entries:
     version: 4.10.24
   - apiVersion: v2
     appVersion: 4.10.23
-    created: "2026-12-18T17:54:43.351476545Z"
+    created: "2026-12-18T18:20:28.741227896Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4beb6ed8d7ad0d4fa0eda96a2d27aacdedebd934bc6dd40c6f288a7e2636f159
     home: https://gravitee.io
@@ -84344,7 +84330,7 @@ entries:
     version: 4.10.23
   - apiVersion: v2
     appVersion: 4.10.22
-    created: "2026-12-18T17:54:43.349326058Z"
+    created: "2026-12-18T18:20:28.739560988Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 938fc5534cf0f66a53448cedc93bea646f77a31fa2144f919360b71cc2ea82d1
     home: https://gravitee.io
@@ -84364,7 +84350,7 @@ entries:
     version: 4.10.22
   - apiVersion: v2
     appVersion: 4.10.21
-    created: "2026-12-18T17:54:43.347199351Z"
+    created: "2026-12-18T18:20:28.738628447Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8f6e261e9431fc9ca05dae91adee921342e2142b2a84170133e5a075b407b7f3
     home: https://gravitee.io
@@ -84384,7 +84370,7 @@ entries:
     version: 4.10.21
   - apiVersion: v2
     appVersion: 4.10.20
-    created: "2026-12-18T17:54:43.345283018Z"
+    created: "2026-12-18T18:20:28.73770173Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: eaa93b6e6b0fe2b9174b14f837e2f2ed6bcb0a3a500cf70d3f800f0b420a0789
     home: https://gravitee.io
@@ -84404,7 +84390,7 @@ entries:
     version: 4.10.20
   - apiVersion: v2
     appVersion: 4.10.19
-    created: "2026-12-18T17:54:43.334462722Z"
+    created: "2026-12-18T18:20:28.731323853Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fe5ff7059e31cca2f340d1b35c872d6444896fe6528015e74878470f68da3482
     home: https://gravitee.io
@@ -84424,7 +84410,7 @@ entries:
     version: 4.10.19
   - apiVersion: v2
     appVersion: 4.10.18
-    created: "2026-12-18T17:54:43.33172393Z"
+    created: "2026-12-18T18:20:28.730426358Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8d44c1becbe1cc3a689021ff8bbad61325e9dfd90bc4ed1386022fa1c955d606
     home: https://gravitee.io
@@ -84444,7 +84430,7 @@ entries:
     version: 4.10.18
   - apiVersion: v2
     appVersion: 4.10.17
-    created: "2026-12-18T17:54:43.330402574Z"
+    created: "2026-12-18T18:20:28.729488847Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0011b7dad9d968dd09d08f969101a8466d283577d0e6213c64ae3bfb2a655a25
     home: https://gravitee.io
@@ -84464,7 +84450,7 @@ entries:
     version: 4.10.17
   - apiVersion: v2
     appVersion: 4.10.16
-    created: "2026-12-18T17:54:43.328907883Z"
+    created: "2026-12-18T18:20:28.728141174Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a9538c81d03927398f92bb864fecdd5e58a425d88d43afcfc391e420a2df5729
     home: https://gravitee.io
@@ -84484,7 +84470,7 @@ entries:
     version: 4.10.16
   - apiVersion: v2
     appVersion: 4.10.15
-    created: "2026-12-18T17:54:43.327077353Z"
+    created: "2026-12-18T18:20:28.726818727Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f71bb192db8c2d99f96946ed93d5716bd2399f2ab9923b27ccb46d1189a6cce9
     home: https://gravitee.io
@@ -84504,7 +84490,7 @@ entries:
     version: 4.10.15
   - apiVersion: v2
     appVersion: 4.10.14
-    created: "2026-12-18T17:54:43.325304224Z"
+    created: "2026-12-18T18:20:28.725903863Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: aba4d03c4c2e1cc1cfcf006c6e2ea0faed06c2d313d593077c705716c2fd4dd8
     home: https://gravitee.io
@@ -84524,7 +84510,7 @@ entries:
     version: 4.10.14
   - apiVersion: v2
     appVersion: 4.10.13
-    created: "2026-12-18T17:54:43.324012728Z"
+    created: "2026-12-18T18:20:28.72497736Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 99bb52ada7680b17de79b0e3db13ca055ca05044e88dd8b22461a09b0c2d7de1
     home: https://gravitee.io
@@ -84544,7 +84530,7 @@ entries:
     version: 4.10.13
   - apiVersion: v2
     appVersion: 4.10.12
-    created: "2026-12-18T17:54:43.322451517Z"
+    created: "2026-12-18T18:20:28.724083661Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0b48d3089dbdc69f0f306e649e8b5f7a2e41ef18e888f7e0efb40826293e1072
     home: https://gravitee.io
@@ -84564,7 +84550,7 @@ entries:
     version: 4.10.12
   - apiVersion: v2
     appVersion: 4.10.11
-    created: "2026-12-18T17:54:43.321157517Z"
+    created: "2026-12-18T18:20:28.723116808Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 96a21f9c54421688f7558b9f3018c392c6c3994642743058db6fa935b9754f9d
     home: https://gravitee.io
@@ -84584,7 +84570,7 @@ entries:
     version: 4.10.11
   - apiVersion: v2
     appVersion: 4.10.10
-    created: "2026-12-18T17:54:43.3198937Z"
+    created: "2026-12-18T18:20:28.721386994Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 95222e67a5e738db321abe9c14ed6889ad3db690727bbfbb2a2e393b8d3a4dfa
     home: https://gravitee.io
@@ -84604,7 +84590,7 @@ entries:
     version: 4.10.10
   - apiVersion: v2
     appVersion: 4.10.9
-    created: "2026-12-18T17:54:43.459397989Z"
+    created: "2026-12-18T18:20:28.805760251Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2fde8af2306a836b8c49e66830774b2401eace0540efaf55a7f8b7660ffa2886
     home: https://gravitee.io
@@ -84624,7 +84610,7 @@ entries:
     version: 4.10.9
   - apiVersion: v2
     appVersion: 4.10.8
-    created: "2026-12-18T17:54:43.458094823Z"
+    created: "2026-12-18T18:20:28.804800162Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 911fbb8251cf274e0fdc96eedd05559ff875b262471b74f2a7bbdbee84d0f109
     home: https://gravitee.io
@@ -84644,7 +84630,7 @@ entries:
     version: 4.10.8
   - apiVersion: v2
     appVersion: 4.10.7
-    created: "2026-12-18T17:54:43.456756297Z"
+    created: "2026-12-18T18:20:28.803887249Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a75ed52e5e4a13d8994f0637c3ecfc01b40b94f96e27f63e2652f1b80b18f355
     home: https://gravitee.io
@@ -84664,7 +84650,7 @@ entries:
     version: 4.10.7
   - apiVersion: v2
     appVersion: 4.10.6
-    created: "2026-12-18T17:54:43.454121285Z"
+    created: "2026-12-18T18:20:28.80295265Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1c213589abfe96bf54e1a484541bdd380b53a97fa83182298c5ed056677b178d
     home: https://gravitee.io
@@ -84684,7 +84670,7 @@ entries:
     version: 4.10.6
   - apiVersion: v2
     appVersion: 4.10.5
-    created: "2026-12-18T17:54:43.436069709Z"
+    created: "2026-12-18T18:20:28.791357093Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1c4fc4943ef3c143d1b3a4cc4243f2c13267d90882e2b1307f3bca7dc8ba625d
     home: https://gravitee.io
@@ -84704,7 +84690,7 @@ entries:
     version: 4.10.5
   - apiVersion: v2
     appVersion: 4.10.4
-    created: "2026-12-18T17:54:43.412171618Z"
+    created: "2026-12-18T18:20:28.775457008Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5fb5f5f50e4b80352b31c6b19fdabdd36e281f6e0fba6b330f36364e5195ac2a
     home: https://gravitee.io
@@ -84724,7 +84710,7 @@ entries:
     version: 4.10.4
   - apiVersion: v2
     appVersion: 4.10.4-alpha-0
-    created: "2026-12-18T17:54:43.403772004Z"
+    created: "2026-12-18T18:20:28.768918476Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 762d72b84cfa326fd4a8493e9bbecbc46415bb117a395996a20585ecfea47b92
     home: https://gravitee.io
@@ -84744,7 +84730,7 @@ entries:
     version: 4.10.4-alpha-0
   - apiVersion: v2
     appVersion: 4.10.3
-    created: "2026-12-18T17:54:43.374466236Z"
+    created: "2026-12-18T18:20:28.753344699Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fe9b54eae46d97e7847ae4bf3389ccf68d8102d1af20d68cbc683befbe676e62
     home: https://gravitee.io
@@ -84764,7 +84750,7 @@ entries:
     version: 4.10.3
   - apiVersion: v2
     appVersion: 4.10.2
-    created: "2026-12-18T17:54:43.343206301Z"
+    created: "2026-12-18T18:20:28.736757485Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 9f47a0829e886686d3822365ce4ba9583ce4c56264cacd4afdc625c745eaae17
     home: https://gravitee.io
@@ -84784,7 +84770,7 @@ entries:
     version: 4.10.2
   - apiVersion: v2
     appVersion: 4.10.1
-    created: "2026-12-18T17:54:43.318560997Z"
+    created: "2026-12-18T18:20:28.720435626Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5950674ee27b5065fade482254455b85555b542e346afb81ede34de1e4185c37
     home: https://gravitee.io
@@ -84804,7 +84790,7 @@ entries:
     version: 4.10.1
   - apiVersion: v2
     appVersion: 4.10.0
-    created: "2026-12-18T17:54:43.311669643Z"
+    created: "2026-12-18T18:20:28.715110277Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8890e36219b0b6a0e9837f0e4fee3bceace164f56cbd16f54735340cdc0966e1
     home: https://gravitee.io
@@ -84824,7 +84810,7 @@ entries:
     version: 4.10.0
   - apiVersion: v2
     appVersion: 4.10.0-alpha-0
-    created: "2026-12-18T17:54:43.304900843Z"
+    created: "2026-12-18T18:20:28.709886931Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1aa4084ef70be43b863df46ec4d7325c58b591ee5d2ebebd15557a6a05aeaefa
     home: https://gravitee.io
@@ -84844,7 +84830,7 @@ entries:
     version: 4.10.0-alpha-0
   - apiVersion: v2
     appVersion: 4.9.39
-    created: "2026-12-18T17:54:44.263871824Z"
+    created: "2026-12-18T18:20:29.347160983Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3cadba5c974da7c747bc5d0d9d18111df686654e344643b05276eb9b1df723ef
     home: https://gravitee.io
@@ -84864,7 +84850,7 @@ entries:
     version: 4.9.39
   - apiVersion: v2
     appVersion: 4.9.38
-    created: "2026-12-18T17:54:44.262103548Z"
+    created: "2026-12-18T18:20:29.346285557Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ee11c9103f3c757889f13fc8179e994dfa88276dd81dfa7de230a47ef6f3d200
     home: https://gravitee.io
@@ -84884,7 +84870,7 @@ entries:
     version: 4.9.38
   - apiVersion: v2
     appVersion: 4.9.37
-    created: "2026-12-18T17:54:44.260347112Z"
+    created: "2026-12-18T18:20:29.345398475Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ea5d8386b334ca128e791210dc1196d4da979d4dc1a357fd576f0fc98253f4a8
     home: https://gravitee.io
@@ -84904,7 +84890,7 @@ entries:
     version: 4.9.37
   - apiVersion: v2
     appVersion: 4.9.36
-    created: "2026-12-18T17:54:44.259024762Z"
+    created: "2026-12-18T18:20:29.344512984Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 396c06c5fd16dcda0eb174135411c2321802d52497d1e85810c00f4452deae2e
     home: https://gravitee.io
@@ -84924,7 +84910,7 @@ entries:
     version: 4.9.36
   - apiVersion: v2
     appVersion: 4.9.35
-    created: "2026-12-18T17:54:44.257703073Z"
+    created: "2026-12-18T18:20:29.343613618Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5ab39a6da348b8d48a0365f67cd24bde0abfc84f22d22df751f60bc0ebfcd325
     home: https://gravitee.io
@@ -84944,7 +84930,7 @@ entries:
     version: 4.9.35
   - apiVersion: v2
     appVersion: 4.9.34
-    created: "2026-12-18T17:54:44.256413204Z"
+    created: "2026-12-18T18:20:29.342620273Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 94d4a315ed180593d2fb404ce2642ba837e1a14bcbb7c83f20972dd58850f5e9
     home: https://gravitee.io
@@ -84964,7 +84950,7 @@ entries:
     version: 4.9.34
   - apiVersion: v2
     appVersion: 4.9.33
-    created: "2026-12-18T17:54:44.255093907Z"
+    created: "2026-12-18T18:20:29.340780207Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 660909a342ee2313e75352be2f673baaabba823237c4878550f9c03fea849e66
     home: https://gravitee.io
@@ -84984,7 +84970,7 @@ entries:
     version: 4.9.33
   - apiVersion: v2
     appVersion: 4.9.32
-    created: "2026-12-18T17:54:44.253625813Z"
+    created: "2026-12-18T18:20:29.339846235Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 861588f03ff7032d14902e36735685d4a504043b34ff7fb24e8be00fe7073746
     home: https://gravitee.io
@@ -85004,7 +84990,7 @@ entries:
     version: 4.9.32
   - apiVersion: v2
     appVersion: 4.9.31
-    created: "2026-12-18T17:54:44.252324401Z"
+    created: "2026-12-18T18:20:29.338943901Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d74629e3ed95b6842c09ae86582235f4c0b516a4edffa18445674f8e2c3cf505
     home: https://gravitee.io
@@ -85024,7 +85010,7 @@ entries:
     version: 4.9.31
   - apiVersion: v2
     appVersion: 4.9.30
-    created: "2026-12-18T17:54:44.251058445Z"
+    created: "2026-12-18T18:20:29.338079803Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e9822eb523d0c563ef4c16a767af01e92aa2a900050c41603e30e23abdfaccd7
     home: https://gravitee.io
@@ -85044,7 +85030,7 @@ entries:
     version: 4.9.30
   - apiVersion: v2
     appVersion: 4.9.29
-    created: "2026-12-18T17:54:44.243015635Z"
+    created: "2026-12-18T18:20:29.331597481Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 305241466feac1874f755cc50d14fbdfef8e92c4d3da13c0c3a97cfa28e1a463
     home: https://gravitee.io
@@ -85064,7 +85050,7 @@ entries:
     version: 4.9.29
   - apiVersion: v2
     appVersion: 4.9.28
-    created: "2026-12-18T17:54:44.241041209Z"
+    created: "2026-12-18T18:20:29.33072866Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d1d6a998c288ff2aee0eced6b139b875427079f82ba2fe928d30fcb2d4d80564
     home: https://gravitee.io
@@ -85084,7 +85070,7 @@ entries:
     version: 4.9.28
   - apiVersion: v2
     appVersion: 4.9.27
-    created: "2026-12-18T17:54:44.239222518Z"
+    created: "2026-12-18T18:20:29.329778136Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5f1f02a873814e45abdf68b59e053269905f0de73e6f7833e9a93f5401baf1c6
     home: https://gravitee.io
@@ -85104,7 +85090,7 @@ entries:
     version: 4.9.27
   - apiVersion: v2
     appVersion: 4.9.26
-    created: "2026-12-18T17:54:44.237198084Z"
+    created: "2026-12-18T18:20:29.327816947Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2c7351d7a1b8a2298b38e7ca1d048db678c639849f0301dddf6c0ee3a15fa9fa
     home: https://gravitee.io
@@ -85124,7 +85110,7 @@ entries:
     version: 4.9.26
   - apiVersion: v2
     appVersion: 4.9.25
-    created: "2026-12-18T17:54:44.235122784Z"
+    created: "2026-12-18T18:20:29.326947753Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4ad53ac821abe8bd71bd3667d993c7a507325e1b203e20f72b52754ffd79c2c1
     home: https://gravitee.io
@@ -85144,7 +85130,7 @@ entries:
     version: 4.9.25
   - apiVersion: v2
     appVersion: 4.9.24
-    created: "2026-12-18T17:54:44.233113436Z"
+    created: "2026-12-18T18:20:29.326094486Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5456d68a31554936b32a43d1b273954f978ac6d0cd99942c7c08e1a1883a8e80
     home: https://gravitee.io
@@ -85164,7 +85150,7 @@ entries:
     version: 4.9.24
   - apiVersion: v2
     appVersion: 4.9.23
-    created: "2026-12-18T17:54:44.231097857Z"
+    created: "2026-12-18T18:20:29.325215446Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: aa5f875c505a936335111d22503e223fff8b3c3744a09891c641ac19d211babd
     home: https://gravitee.io
@@ -85184,7 +85170,7 @@ entries:
     version: 4.9.23
   - apiVersion: v2
     appVersion: 4.9.22
-    created: "2026-12-18T17:54:44.229053285Z"
+    created: "2026-12-18T18:20:29.324347454Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 880a083d02e99dc91878c127297c7bb32eaa49f3b99a2265c4bdb32d0b160e83
     home: https://gravitee.io
@@ -85204,7 +85190,7 @@ entries:
     version: 4.9.22
   - apiVersion: v2
     appVersion: 4.9.21
-    created: "2026-12-18T17:54:44.227031027Z"
+    created: "2026-12-18T18:20:29.323428583Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 10a869b9a2e409f3b1b29d5f819acfb7963795c3a63dcf419caf7134c95ab29a
     home: https://gravitee.io
@@ -85224,7 +85210,7 @@ entries:
     version: 4.9.21
   - apiVersion: v2
     appVersion: 4.9.20
-    created: "2026-12-18T17:54:44.225055602Z"
+    created: "2026-12-18T18:20:29.321779223Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: cb8320dda60e364f8a33d9389f0be2ec4d4b156c3934e8a15eb338a3ca123003
     home: https://gravitee.io
@@ -85244,7 +85230,7 @@ entries:
     version: 4.9.20
   - apiVersion: v2
     appVersion: 4.9.19
-    created: "2026-12-18T17:54:44.214473247Z"
+    created: "2026-12-18T18:20:29.315476615Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fcf4a4ed4e58c421bb3d370dae81f04ff0d6c47dea5d02b6415ed6b85a78f00c
     home: https://gravitee.io
@@ -85264,7 +85250,7 @@ entries:
     version: 4.9.19
   - apiVersion: v2
     appVersion: 4.9.17
-    created: "2026-12-18T17:54:44.212588065Z"
+    created: "2026-12-18T18:20:29.314568967Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0af996d0c7f71154a18ce67279db6f8c07066ff9e0fa15ab8da57825cdcb5bd9
     home: https://gravitee.io
@@ -85284,7 +85270,7 @@ entries:
     version: 4.9.17
   - apiVersion: v2
     appVersion: 4.9.16
-    created: "2026-12-18T17:54:44.21074906Z"
+    created: "2026-12-18T18:20:29.313695301Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 667fc968019f85bf03095374eae0a48c74ca4745f1d4b4bd071e7df0054d8a6b
     home: https://gravitee.io
@@ -85304,7 +85290,7 @@ entries:
     version: 4.9.16
   - apiVersion: v2
     appVersion: 4.9.15
-    created: "2026-12-18T17:54:44.208960717Z"
+    created: "2026-12-18T18:20:29.312809063Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4ad5dbb6a26966b498d496b5a1f67d2f9d163a9f1e2b763334a0bbb87e3e179c
     home: https://gravitee.io
@@ -85324,7 +85310,7 @@ entries:
     version: 4.9.15
   - apiVersion: v2
     appVersion: 4.9.14
-    created: "2026-12-18T17:54:44.20698455Z"
+    created: "2026-12-18T18:20:29.311900939Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 73cdf20e14cb150649353f04d2587d7454c6542745290470fc0a7a03a057a0cf
     home: https://gravitee.io
@@ -85344,7 +85330,7 @@ entries:
     version: 4.9.14
   - apiVersion: v2
     appVersion: 4.9.13
-    created: "2026-12-18T17:54:44.205245529Z"
+    created: "2026-12-18T18:20:29.310990565Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: cb46a0d36e84b80b018b4e69a07c455b0556b7a6e538955185ac16d2357d872a
     home: https://gravitee.io
@@ -85364,7 +85350,7 @@ entries:
     version: 4.9.13
   - apiVersion: v2
     appVersion: 4.9.13-alpha-0
-    created: "2026-12-18T17:54:44.196888166Z"
+    created: "2026-12-18T18:20:29.30588601Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f6cd507a09e84cbdae89bfad0735453c6ab50d7f4b7aa5d5cad84f6feb4ac250
     home: https://gravitee.io
@@ -85384,7 +85370,7 @@ entries:
     version: 4.9.13-alpha-0
   - apiVersion: v2
     appVersion: 4.9.12
-    created: "2026-12-18T17:54:44.188686619Z"
+    created: "2026-12-18T18:20:29.300605088Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7a9a2d919fe7c5d9fae7135e41741dc638ea4b0b95dac006cd44bcea6508ed2e
     home: https://gravitee.io
@@ -85404,7 +85390,7 @@ entries:
     version: 4.9.12
   - apiVersion: v2
     appVersion: 4.9.11
-    created: "2026-12-18T17:54:44.183060324Z"
+    created: "2026-12-18T18:20:29.295116917Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 95e31e672665ce8bba924854cd8a573dd7c37d8efeff195800ffe91a9dfabfdd
     home: https://gravitee.io
@@ -85424,7 +85410,7 @@ entries:
     version: 4.9.11
   - apiVersion: v2
     appVersion: 4.9.10
-    created: "2026-12-18T17:54:44.177317506Z"
+    created: "2026-12-18T18:20:29.290015813Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 31ea21a96982f1602c6c5fef0e539fe04cc47d7933f89b96264930d87cb2fe93
     home: https://gravitee.io
@@ -85444,7 +85430,7 @@ entries:
     version: 4.9.10
   - apiVersion: v2
     appVersion: 4.9.9
-    created: "2026-12-18T17:54:44.303218052Z"
+    created: "2026-12-18T18:20:29.377915037Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: bf9eab9ef24682681585092991086b413c173ba26f5c5716cee0e4863c5a6f64
     home: https://gravitee.io
@@ -85464,7 +85450,7 @@ entries:
     version: 4.9.9
   - apiVersion: v2
     appVersion: 4.9.8
-    created: "2026-12-18T17:54:44.295862509Z"
+    created: "2026-12-18T18:20:29.372693018Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4516da0e04ad247b48113bde6d14839c26a63b10e134ef843f63011928e0aa0e
     home: https://gravitee.io
@@ -85484,7 +85470,7 @@ entries:
     version: 4.9.8
   - apiVersion: v2
     appVersion: 4.9.7
-    created: "2026-12-18T17:54:44.290153213Z"
+    created: "2026-12-18T18:20:29.36763863Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 423ecbde150afc4c4592c5771653a2d4aa6b80bddb270d25074a4eb338f9ee76
     home: https://gravitee.io
@@ -85504,7 +85490,7 @@ entries:
     version: 4.9.7
   - apiVersion: v2
     appVersion: 4.9.6
-    created: "2026-12-18T17:54:44.283561416Z"
+    created: "2026-12-18T18:20:29.362670209Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1a63c25b17bb39b31eec1dfce595c52889fbcace41fb92900111e6adb5a45162
     home: https://gravitee.io
@@ -85524,7 +85510,7 @@ entries:
     version: 4.9.6
   - apiVersion: v2
     appVersion: 4.9.5
-    created: "2026-12-18T17:54:44.277821134Z"
+    created: "2026-12-18T18:20:29.357568685Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e4fc270617aee4452dfb1a00318aa4962c6b8fb37a4a66d032357d0174727a8a
     home: https://gravitee.io
@@ -85544,7 +85530,7 @@ entries:
     version: 4.9.5
   - apiVersion: v2
     appVersion: 4.9.4
-    created: "2026-12-18T17:54:44.272095912Z"
+    created: "2026-12-18T18:20:29.35245297Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0606b8a1c59733ec6e2320cf84f32fe1f15923e9d501e18b40ca2c3e35a3537d
     home: https://gravitee.io
@@ -85564,7 +85550,7 @@ entries:
     version: 4.9.4
   - apiVersion: v2
     appVersion: 4.9.3
-    created: "2026-12-18T17:54:44.249724668Z"
+    created: "2026-12-18T18:20:29.337161807Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 420c59b849024366df3fc08966d7cc107caa66d3d6f3f6c277947c8b7da48434
     home: https://gravitee.io
@@ -85584,7 +85570,7 @@ entries:
     version: 4.9.3
   - apiVersion: v2
     appVersion: 4.9.2
-    created: "2026-12-18T17:54:44.223239279Z"
+    created: "2026-12-18T18:20:29.320885205Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3950dcaffc52431241ec969cfb276737675bac45412263c833b849f553d2eb1e
     home: https://gravitee.io
@@ -85604,7 +85590,7 @@ entries:
     version: 4.9.2
   - apiVersion: v2
     appVersion: 4.9.1
-    created: "2026-12-18T17:54:44.170799301Z"
+    created: "2026-12-18T18:20:29.285676439Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 88a6ad7584dfdbf697d004050839172edbe42fc81f534fcfbd763f27ff4b61df
     home: https://gravitee.io
@@ -85624,7 +85610,7 @@ entries:
     version: 4.9.1
   - apiVersion: v2
     appVersion: 4.9.0
-    created: "2026-12-18T17:54:44.165103373Z"
+    created: "2026-12-18T18:20:29.280411011Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f7eafe88039b0d9b372cd7347bdaf8b9ba4947d9aae3fa01f67a42234d64a921
     home: https://gravitee.io
@@ -85644,7 +85630,7 @@ entries:
     version: 4.9.0
   - apiVersion: v2
     appVersion: 4.8.32
-    created: "2026-12-18T17:54:44.122663707Z"
+    created: "2026-12-18T18:20:29.244281304Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1f6dca4e67307f67567f7c108069f51df0e2d3a11aa58f3ccfecb7c9e653356c
     home: https://gravitee.io
@@ -85664,7 +85650,7 @@ entries:
     version: 4.8.32
   - apiVersion: v2
     appVersion: 4.8.31
-    created: "2026-12-18T17:54:44.120911113Z"
+    created: "2026-12-18T18:20:29.243377393Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 79ce9ee85e614d02362d6f4797a9d1647ed65d9d6944c59e8ef5758f2d507480
     home: https://gravitee.io
@@ -85684,7 +85670,7 @@ entries:
     version: 4.8.31
   - apiVersion: v2
     appVersion: 4.8.30
-    created: "2026-12-18T17:54:44.119276679Z"
+    created: "2026-12-18T18:20:29.241596761Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 9d10e6bd37f0fe7706f06516b62574a26f983cc5e5746b32d277ef7ef91d533e
     home: https://gravitee.io
@@ -85704,7 +85690,7 @@ entries:
     version: 4.8.30
   - apiVersion: v2
     appVersion: 4.8.29
-    created: "2026-12-18T17:54:44.102334955Z"
+    created: "2026-12-18T18:20:29.231157845Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 126a06a4f54cfdb8a9984227d7f2313c42ae0818c91aa50d17dd7a6778f5d519
     home: https://gravitee.io
@@ -85724,7 +85710,7 @@ entries:
     version: 4.8.29
   - apiVersion: v2
     appVersion: 4.8.28
-    created: "2026-12-18T17:54:44.100962419Z"
+    created: "2026-12-18T18:20:29.229349365Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: cc8ca0efc89dac2fdd95b20ef15084e838c0a4fe7c3c6aa173b48f75e26f9c1d
     home: https://gravitee.io
@@ -85744,7 +85730,7 @@ entries:
     version: 4.8.28
   - apiVersion: v2
     appVersion: 4.8.27
-    created: "2026-12-18T17:54:44.099525615Z"
+    created: "2026-12-18T18:20:29.2285124Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7d61d554f3562ba8306de76771b1325a310ba9309f2da45635fbd2165ae57888
     home: https://gravitee.io
@@ -85764,7 +85750,7 @@ entries:
     version: 4.8.27
   - apiVersion: v2
     appVersion: 4.8.26
-    created: "2026-12-18T17:54:44.098236583Z"
+    created: "2026-12-18T18:20:29.227627353Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 77c0d25a54dbac5dcbfdaf7500b73191f406a1e3226cf0f9c069b33166f53f39
     home: https://gravitee.io
@@ -85784,7 +85770,7 @@ entries:
     version: 4.8.26
   - apiVersion: v2
     appVersion: 4.8.25
-    created: "2026-12-18T17:54:44.096968923Z"
+    created: "2026-12-18T18:20:29.22675211Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c7d34cbd968c9b02daebff56637b771cdf699e88a88211cb9715f6a8070a83f5
     home: https://gravitee.io
@@ -85804,7 +85790,7 @@ entries:
     version: 4.8.25
   - apiVersion: v2
     appVersion: 4.8.24
-    created: "2026-12-18T17:54:44.095782366Z"
+    created: "2026-12-18T18:20:29.225916025Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 040367e47c26f0377607d913335221ed20b75e0389421d2772436ce0c6954235
     home: https://gravitee.io
@@ -85824,7 +85810,7 @@ entries:
     version: 4.8.24
   - apiVersion: v2
     appVersion: 4.8.23
-    created: "2026-12-18T17:54:44.094558192Z"
+    created: "2026-12-18T18:20:29.225082571Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1a1cee8cd261563137ded3198251f793df59a7db9cd00618e801ad8ac0d173bc
     home: https://gravitee.io
@@ -85844,7 +85830,7 @@ entries:
     version: 4.8.23
   - apiVersion: v2
     appVersion: 4.8.22
-    created: "2026-12-18T17:54:44.093043212Z"
+    created: "2026-12-18T18:20:29.224228183Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 41e722edf394e49853e2a228e5df98db2a6addf42e21936233004235e36750de
     home: https://gravitee.io
@@ -85864,7 +85850,7 @@ entries:
     version: 4.8.22
   - apiVersion: v2
     appVersion: 4.8.21
-    created: "2026-12-18T17:54:44.091480824Z"
+    created: "2026-12-18T18:20:29.223376764Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7d9ac841553cfabec30514f04e0beb684e606fec06889d147ea95b63cc70cbaf
     home: https://gravitee.io
@@ -85884,7 +85870,7 @@ entries:
     version: 4.8.21
   - apiVersion: v2
     appVersion: 4.8.20
-    created: "2026-12-18T17:54:44.09024136Z"
+    created: "2026-12-18T18:20:29.222497619Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4c49f7344c23cbdbf6102f52ccb29ecee1774b2a090392d40ebbb8a719fad7d7
     home: https://gravitee.io
@@ -85904,7 +85890,7 @@ entries:
     version: 4.8.20
   - apiVersion: v2
     appVersion: 4.8.19
-    created: "2026-12-18T17:54:44.07675174Z"
+    created: "2026-12-18T18:20:29.212124061Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: df07620224e81e802ddd02b470150725ac94aadb37a12735598e96f04d8f3fb0
     home: https://gravitee.io
@@ -85924,7 +85910,7 @@ entries:
     version: 4.8.19
   - apiVersion: v2
     appVersion: 4.8.18
-    created: "2026-12-18T17:54:44.068697717Z"
+    created: "2026-12-18T18:20:29.20685136Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f593d6baa73300e9e79969fd2438cdef36edd7cd51f030a9d173ebe84b85464d
     home: https://gravitee.io
@@ -85944,7 +85930,7 @@ entries:
     version: 4.8.18
   - apiVersion: v2
     appVersion: 4.8.17
-    created: "2026-12-18T17:54:44.060322013Z"
+    created: "2026-12-18T18:20:29.20175328Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 19b6b0b8236e1427458504ccfd19a145c7e7007d380fd062fbf66f9a51f2c5b6
     home: https://gravitee.io
@@ -85964,7 +85950,7 @@ entries:
     version: 4.8.17
   - apiVersion: v2
     appVersion: 4.8.16
-    created: "2026-12-18T17:54:44.053108102Z"
+    created: "2026-12-18T18:20:29.196600923Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 319be26f50a4673722b7b0a7c84ce10a127b630bf27b40221fad47fe3c44b8a9
     home: https://gravitee.io
@@ -85984,7 +85970,7 @@ entries:
     version: 4.8.16
   - apiVersion: v2
     appVersion: 4.8.15
-    created: "2026-12-18T17:54:44.046882911Z"
+    created: "2026-12-18T18:20:29.192349093Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 12c23b145500cb130e838539077e2adbf572b461a60a5e98c79ecf60c49624d6
     home: https://gravitee.io
@@ -86004,7 +85990,7 @@ entries:
     version: 4.8.15
   - apiVersion: v2
     appVersion: 4.8.14
-    created: "2026-12-18T17:54:44.03964913Z"
+    created: "2026-12-18T18:20:29.187042296Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a77dc907471804f7025020f8869dd6dca2d9fdc7372b3bec2c9ea2d7b5a51073
     home: https://gravitee.io
@@ -86024,7 +86010,7 @@ entries:
     version: 4.8.14
   - apiVersion: v2
     appVersion: 4.8.13
-    created: "2026-12-18T17:54:44.032174485Z"
+    created: "2026-12-18T18:20:29.182171591Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c6e2d49eac86468b5b4823e3186a53794344c3ce8b24c87018de7d573bb6150a
     home: https://gravitee.io
@@ -86044,7 +86030,7 @@ entries:
     version: 4.8.13
   - apiVersion: v2
     appVersion: 4.8.12
-    created: "2026-12-18T17:54:44.026607809Z"
+    created: "2026-12-18T18:20:29.177100598Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6989ed73709cce9d800e89582c9498169806d130a6a435972b326f8ea96d7bc0
     home: https://gravitee.io
@@ -86064,7 +86050,7 @@ entries:
     version: 4.8.12
   - apiVersion: v2
     appVersion: 4.8.11
-    created: "2026-12-18T17:54:44.01962679Z"
+    created: "2026-12-18T18:20:29.172153039Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f4eaa366a6609915fee4193a5392eb91011d54e2a18a12878f2cc8ec05847e5d
     home: https://gravitee.io
@@ -86084,7 +86070,7 @@ entries:
     version: 4.8.11
   - apiVersion: v2
     appVersion: 4.8.10
-    created: "2026-12-18T17:54:44.01393747Z"
+    created: "2026-12-18T18:20:29.167091294Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: dd85b0b9f02959641b5d35ffdbb750690661bbc5432c6f4f3c22b2e4acd617b3
     home: https://gravitee.io
@@ -86104,7 +86090,7 @@ entries:
     version: 4.8.10
   - apiVersion: v2
     appVersion: 4.8.9
-    created: "2026-12-18T17:54:44.159441526Z"
+    created: "2026-12-18T18:20:29.275362675Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b8cbafdad1cfbb2d0d2edb1ac67a2aeb24b88948853c5d0f763d00cfe05df04f
     home: https://gravitee.io
@@ -86124,7 +86110,7 @@ entries:
     version: 4.8.9
   - apiVersion: v2
     appVersion: 4.8.8
-    created: "2026-12-18T17:54:44.152961028Z"
+    created: "2026-12-18T18:20:29.270145743Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3e7046a1d734387430ca5b3c5ffc546986b3d5ec60c29854f33ff07fe1f6562c
     home: https://gravitee.io
@@ -86144,7 +86130,7 @@ entries:
     version: 4.8.8
   - apiVersion: v2
     appVersion: 4.8.7
-    created: "2026-12-18T17:54:44.147342446Z"
+    created: "2026-12-18T18:20:29.265101936Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f7d6cc16230c55e0993040e02938db2f7dd33848363bbcd385f7db97772fb824
     home: https://gravitee.io
@@ -86164,7 +86150,7 @@ entries:
     version: 4.8.7
   - apiVersion: v2
     appVersion: 4.8.6
-    created: "2026-12-18T17:54:44.140787486Z"
+    created: "2026-12-18T18:20:29.260057483Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3f0f3b7d07928a057712a04d4487ebbdf554a71705b88339253b80c88ec841de
     home: https://gravitee.io
@@ -86184,7 +86170,7 @@ entries:
     version: 4.8.6
   - apiVersion: v2
     appVersion: 4.8.5
-    created: "2026-12-18T17:54:44.134546997Z"
+    created: "2026-12-18T18:20:29.254639862Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 60cd5639d8b33959a2912a7e444b56c3c11eb8be72317dec2111edb2331acc1c
     home: https://gravitee.io
@@ -86204,7 +86190,7 @@ entries:
     version: 4.8.5
   - apiVersion: v2
     appVersion: 4.8.4
-    created: "2026-12-18T17:54:44.12899464Z"
+    created: "2026-12-18T18:20:29.249701884Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: febebb44dd9f55b2767b22cd65ac784afbf5c441ec5168279d708384488c6d4c
     home: https://gravitee.io
@@ -86224,7 +86210,7 @@ entries:
     version: 4.8.4
   - apiVersion: v2
     appVersion: 4.8.3
-    created: "2026-12-18T17:54:44.117512291Z"
+    created: "2026-12-18T18:20:29.240733869Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f24f71f3b8e782842d085e181ee109b80db62209361b0d6712bcfc386f16a1e1
     home: https://gravitee.io
@@ -86244,7 +86230,7 @@ entries:
     version: 4.8.3
   - apiVersion: v2
     appVersion: 4.8.3-alpha
-    created: "2026-12-18T17:54:44.110320022Z"
+    created: "2026-12-18T18:20:29.236131524Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1f3de0423811671c2fc6bfb4562d8906076c068654bb8c0e2df81374ba22190a
     home: https://gravitee.io
@@ -86264,7 +86250,7 @@ entries:
     version: 4.8.3-alpha
   - apiVersion: v2
     appVersion: 4.8.2
-    created: "2026-12-18T17:54:44.084698767Z"
+    created: "2026-12-18T18:20:29.216973634Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0b2012a1dc8762e766b76843694f1499159c96e9d40f5a03f95cf8e133569b10
     home: https://gravitee.io
@@ -86284,7 +86270,7 @@ entries:
     version: 4.8.2
   - apiVersion: v2
     appVersion: 4.8.1
-    created: "2026-12-18T17:54:44.00722122Z"
+    created: "2026-12-18T18:20:29.162740643Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 201f9245ffe53f9f67877e4fdacfc5bb6cf1fec6a5489180fd78cc0ee06c7675
     home: https://gravitee.io
@@ -86304,7 +86290,7 @@ entries:
     version: 4.8.1
   - apiVersion: v2
     appVersion: 4.8.0
-    created: "2026-12-18T17:54:44.001033083Z"
+    created: "2026-12-18T18:20:29.157416488Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4784bb49523b2b00ab19c787bccd355db13cdc3437cef07e0063d8fd0d98ed73
     home: https://gravitee.io
@@ -86324,7 +86310,7 @@ entries:
     version: 4.8.0
   - apiVersion: v2
     appVersion: 4.7.29
-    created: "2026-12-18T17:54:43.979507433Z"
+    created: "2026-12-18T18:20:29.139862258Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0169710615520a68cba58964b7094a5fe0cf39c6f9cc8e9f1d9a1ff8c3380ffd
     home: https://gravitee.io
@@ -86344,7 +86330,7 @@ entries:
     version: 4.7.29
   - apiVersion: v2
     appVersion: 4.7.28
-    created: "2026-12-18T17:54:43.977584808Z"
+    created: "2026-12-18T18:20:29.137671565Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 474365605c5c8e4c8cbac73b8644257ca45634cd8d8ddf1de8cd93435ea716cb
     home: https://gravitee.io
@@ -86364,7 +86350,7 @@ entries:
     version: 4.7.28
   - apiVersion: v2
     appVersion: 4.7.27
-    created: "2026-12-18T17:54:43.975654571Z"
+    created: "2026-12-18T18:20:29.13629716Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a043322af358c654b952c84e5582b36c1e0f22ce37ac5c5ec45fc1e6bae97ffd
     home: https://gravitee.io
@@ -86384,7 +86370,7 @@ entries:
     version: 4.7.27
   - apiVersion: v2
     appVersion: 4.7.26
-    created: "2026-12-18T17:54:43.972484728Z"
+    created: "2026-12-18T18:20:29.134850006Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e061f7501659b893009aee7bc7a934293b018b74292dee88cb2a5dee1216b1c8
     home: https://gravitee.io
@@ -86404,7 +86390,7 @@ entries:
     version: 4.7.26
   - apiVersion: v2
     appVersion: 4.7.25
-    created: "2026-12-18T17:54:43.970643769Z"
+    created: "2026-12-18T18:20:29.133150121Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5ace23de623d02e8ee0c203258ab5ae667f56df68ba76d92580c3b42cf2c23ce
     home: https://gravitee.io
@@ -86424,7 +86410,7 @@ entries:
     version: 4.7.25
   - apiVersion: v2
     appVersion: 4.7.24
-    created: "2026-12-18T17:54:43.968810426Z"
+    created: "2026-12-18T18:20:29.1313456Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 895aad894f353772f34432ac80a62a401675111bc42823283b69c82909dce378
     home: https://gravitee.io
@@ -86444,7 +86430,7 @@ entries:
     version: 4.7.24
   - apiVersion: v2
     appVersion: 4.7.23
-    created: "2026-12-18T17:54:43.9669737Z"
+    created: "2026-12-18T18:20:29.129974034Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e56ab8e1e5f739966ed534fcfbde47e47846ae58cce6fe62ede0708c9948243c
     home: https://gravitee.io
@@ -86464,7 +86450,7 @@ entries:
     version: 4.7.23
   - apiVersion: v2
     appVersion: 4.7.22
-    created: "2026-12-18T17:54:43.965048859Z"
+    created: "2026-12-18T18:20:29.128585733Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fdbcca5464c2e0e4bdf349849238a8655978020805b90d33c66b7f9438436cff
     home: https://gravitee.io
@@ -86484,7 +86470,7 @@ entries:
     version: 4.7.22
   - apiVersion: v2
     appVersion: 4.7.21
-    created: "2026-12-18T17:54:43.962253056Z"
+    created: "2026-12-18T18:20:29.126450435Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fe4bc565b20d713fe30843ef30077196ccd457e1c7b82679107aca024da0a992
     home: https://gravitee.io
@@ -86504,7 +86490,7 @@ entries:
     version: 4.7.21
   - apiVersion: v2
     appVersion: 4.7.20
-    created: "2026-12-18T17:54:43.960134796Z"
+    created: "2026-12-18T18:20:29.125106325Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 695dda843f4df0e1c669908a5d06720ef013c0a2e971b84b33256fa51694b6f5
     home: https://gravitee.io
@@ -86524,7 +86510,7 @@ entries:
     version: 4.7.20
   - apiVersion: v2
     appVersion: 4.7.19
-    created: "2026-12-18T17:54:43.9558273Z"
+    created: "2026-12-18T18:20:29.121697542Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fde8af27c8404a25758776b540db73e0a0ff3e1d92a80353543092f82749f511
     home: https://gravitee.io
@@ -86544,7 +86530,7 @@ entries:
     version: 4.7.19
   - apiVersion: v2
     appVersion: 4.7.18
-    created: "2026-12-18T17:54:43.952759044Z"
+    created: "2026-12-18T18:20:29.120304507Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2b22625d4234c37abdb85e5348dbf1750844ea60c0c5efc2e4040bbe7002bf24
     home: https://gravitee.io
@@ -86564,7 +86550,7 @@ entries:
     version: 4.7.18
   - apiVersion: v2
     appVersion: 4.7.17
-    created: "2026-12-18T17:54:43.950898197Z"
+    created: "2026-12-18T18:20:29.118923774Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5472b85b5ea6e76a7bbd97d6d59aa1d6a1a8ccf8a8edf123bd30c25ca3c3d5c8
     home: https://gravitee.io
@@ -86584,7 +86570,7 @@ entries:
     version: 4.7.17
   - apiVersion: v2
     appVersion: 4.7.16
-    created: "2026-12-18T17:54:43.949002659Z"
+    created: "2026-12-18T18:20:29.117519919Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 61dfd49974ba7bf3f06ff91644c43061951e3280bddd948d465fe7663d9c2c9f
     home: https://gravitee.io
@@ -86604,7 +86590,7 @@ entries:
     version: 4.7.16
   - apiVersion: v2
     appVersion: 4.7.15
-    created: "2026-12-18T17:54:43.947126269Z"
+    created: "2026-12-18T18:20:29.115368595Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 824a4fb27e19f6ed08d3efd6de48aa1aa39169c653238ed6d8d0b91e04912916
     home: https://gravitee.io
@@ -86624,7 +86610,7 @@ entries:
     version: 4.7.15
   - apiVersion: v2
     appVersion: 4.7.14
-    created: "2026-12-18T17:54:43.945250621Z"
+    created: "2026-12-18T18:20:29.11399191Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 27034e617592976367665a707387d1fab9ce667ad8717c99bce5c0c6acac43ca
     home: https://gravitee.io
@@ -86644,7 +86630,7 @@ entries:
     version: 4.7.14
   - apiVersion: v2
     appVersion: 4.7.13
-    created: "2026-12-18T17:54:43.943439354Z"
+    created: "2026-12-18T18:20:29.112648169Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3af1689ea9685590c6c654e9ffb54f7082feeeb6f8ad01e53906cfa12e7d7f68
     home: https://gravitee.io
@@ -86664,7 +86650,7 @@ entries:
     version: 4.7.13
   - apiVersion: v2
     appVersion: 4.7.12
-    created: "2026-12-18T17:54:43.941624651Z"
+    created: "2026-12-18T18:20:29.110618891Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5d5d522069a89aa928de8f3e42fdf5c9657de0967c9d3b708d2c8f61a1a0a6f5
     home: https://gravitee.io
@@ -86684,7 +86670,7 @@ entries:
     version: 4.7.12
   - apiVersion: v2
     appVersion: 4.7.11
-    created: "2026-12-18T17:54:43.939821996Z"
+    created: "2026-12-18T18:20:29.109299729Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 33dc22778955add1b78921238bee9586cd152706eaac310c886efd6356d019f1
     home: https://gravitee.io
@@ -86704,7 +86690,7 @@ entries:
     version: 4.7.11
   - apiVersion: v2
     appVersion: 4.7.10
-    created: "2026-12-18T17:54:43.937968637Z"
+    created: "2026-12-18T18:20:29.107952901Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0ea74a4581ae590622334bcf39d7276f128c49ad84af4b4ebef4ecfc7a59d100
     home: https://gravitee.io
@@ -86724,7 +86710,7 @@ entries:
     version: 4.7.10
   - apiVersion: v2
     appVersion: 4.7.9
-    created: "2026-12-18T17:54:43.995136462Z"
+    created: "2026-12-18T18:20:29.152294126Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ad95227bd48d4ad3a2e836976ffde17e3dbc8d6ca927038f689b25056503bbdc
     home: https://gravitee.io
@@ -86744,7 +86730,7 @@ entries:
     version: 4.7.9
   - apiVersion: v2
     appVersion: 4.7.9-alpha
-    created: "2026-12-18T17:54:43.993277478Z"
+    created: "2026-12-18T18:20:29.150847836Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 520ac94d611f49f0b9202892464a0e1dbbaec935048fd2d04252e8c4d15203bd
     home: https://gravitee.io
@@ -86764,7 +86750,7 @@ entries:
     version: 4.7.9-alpha
   - apiVersion: v2
     appVersion: 4.7.8
-    created: "2026-12-18T17:54:43.990269669Z"
+    created: "2026-12-18T18:20:29.14863116Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d6b4d75f15e4f1654c18ba65485aedb62793ae103d3788843a8e07e6c0bcc315
     home: https://gravitee.io
@@ -86784,7 +86770,7 @@ entries:
     version: 4.7.8
   - apiVersion: v2
     appVersion: 4.7.7
-    created: "2026-12-18T17:54:43.98842661Z"
+    created: "2026-12-18T18:20:29.147298728Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: dffecca228514cb1488c4e23552255bf616ddd60cde175a5f174c58d3d95208e
     home: https://gravitee.io
@@ -86804,7 +86790,7 @@ entries:
     version: 4.7.7
   - apiVersion: v2
     appVersion: 4.7.6
-    created: "2026-12-18T17:54:43.986598807Z"
+    created: "2026-12-18T18:20:29.145961196Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 175e1fde1b9500af1add59c3e6cbf7926cf865296a2547fcdd18d0be019f00fc
     home: https://gravitee.io
@@ -86824,7 +86810,7 @@ entries:
     version: 4.7.6
   - apiVersion: v2
     appVersion: 4.7.5
-    created: "2026-12-18T17:54:43.984828088Z"
+    created: "2026-12-18T18:20:29.143843932Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 463f924e4f96f5d2991d71095d68ebb2b69cce1a4c98e9b92751d75345cb029e
     home: https://gravitee.io
@@ -86844,7 +86830,7 @@ entries:
     version: 4.7.5
   - apiVersion: v2
     appVersion: 4.7.4
-    created: "2026-12-18T17:54:43.983038833Z"
+    created: "2026-12-18T18:20:29.142519329Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 33b261ec8205aa99902bc3d0f0ff51a59dda3e1d6e46310724b05d75caaa89d3
     home: https://gravitee.io
@@ -86864,7 +86850,7 @@ entries:
     version: 4.7.4
   - apiVersion: v2
     appVersion: 4.7.3
-    created: "2026-12-18T17:54:43.981265719Z"
+    created: "2026-12-18T18:20:29.141199161Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3fe16cbdf7ffaa27a72e55c5fbfb5ab076d5f4814f152112732b8545aa7eaec3
     home: https://gravitee.io
@@ -86884,7 +86870,7 @@ entries:
     version: 4.7.3
   - apiVersion: v2
     appVersion: 4.7.2
-    created: "2026-12-18T17:54:43.958024526Z"
+    created: "2026-12-18T18:20:29.12370453Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 04c8f16fc1be1a93c03fcafe74c7ddc683de47d82ee75739bbf5a0e62d8e7e9e
     home: https://gravitee.io
@@ -86904,7 +86890,7 @@ entries:
     version: 4.7.2
   - apiVersion: v2
     appVersion: 4.7.1
-    created: "2026-12-18T17:54:43.935018734Z"
+    created: "2026-12-18T18:20:29.106558872Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3d9dd073331c7d752177ccaef0e23ace91a5fa4a2df0e513e637688526a32630
     home: https://gravitee.io
@@ -86924,7 +86910,7 @@ entries:
     version: 4.7.1
   - apiVersion: v2
     appVersion: 4.7.0
-    created: "2026-12-18T17:54:43.9332657Z"
+    created: "2026-12-18T18:20:29.104604316Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: efa2e7ccab023bd574b61eb76d508bcaf4ba6a3983a297b8f5e25ef6021e8077
     home: https://gravitee.io
@@ -86944,7 +86930,7 @@ entries:
     version: 4.7.0
   - apiVersion: v2
     appVersion: 4.6.29
-    created: "2026-12-18T17:54:43.91668353Z"
+    created: "2026-12-18T18:20:29.093047662Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 519e75a64c349bbb0f47a612ceb3054bc9cdc445242c6a6a890b0d5c106e649a
     home: https://gravitee.io
@@ -86964,7 +86950,7 @@ entries:
     version: 4.6.29
   - apiVersion: v2
     appVersion: 4.6.28
-    created: "2026-12-18T17:54:43.91482549Z"
+    created: "2026-12-18T18:20:29.091716475Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ed833e1cc42c84426d9e0fea3eddc231a167af36dac3f246da0b204e9dd0b855
     home: https://gravitee.io
@@ -86984,7 +86970,7 @@ entries:
     version: 4.6.28
   - apiVersion: v2
     appVersion: 4.6.27
-    created: "2026-12-18T17:54:43.912938059Z"
+    created: "2026-12-18T18:20:29.090394545Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4e4ed0a90e43c02d6bed8342716cf9905a02f34b80bd88d7a114ef3fe48ca844
     home: https://gravitee.io
@@ -87004,7 +86990,7 @@ entries:
     version: 4.6.27
   - apiVersion: v2
     appVersion: 4.6.26
-    created: "2026-12-18T17:54:43.911054863Z"
+    created: "2026-12-18T18:20:29.089051608Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6018b532053d2d301108b8c5cb98df2d476b35c0df7af01e295a37ccfa6c5c08
     home: https://gravitee.io
@@ -87024,7 +87010,7 @@ entries:
     version: 4.6.26
   - apiVersion: v2
     appVersion: 4.6.25
-    created: "2026-12-18T17:54:43.909234744Z"
+    created: "2026-12-18T18:20:29.086995849Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c6f11e16d715865ca964b77ac2d7ed54a572f394245e8c5f1b00aa689b0451bb
     home: https://gravitee.io
@@ -87044,7 +87030,7 @@ entries:
     version: 4.6.25
   - apiVersion: v2
     appVersion: 4.6.24
-    created: "2026-12-18T17:54:43.907410857Z"
+    created: "2026-12-18T18:20:29.085627845Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 42097b1c2b72b24ceb5c54247a30f7a8914c9935fc78ed669d33325836219894
     home: https://gravitee.io
@@ -87064,7 +87050,7 @@ entries:
     version: 4.6.24
   - apiVersion: v2
     appVersion: 4.6.23
-    created: "2026-12-18T17:54:43.905603713Z"
+    created: "2026-12-18T18:20:29.084299808Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ca3eba1a4b7fbbbe9f8132d668e76f96b4a755ed0ff6fe1049911f9783d42078
     home: https://gravitee.io
@@ -87084,7 +87070,7 @@ entries:
     version: 4.6.23
   - apiVersion: v2
     appVersion: 4.6.22
-    created: "2026-12-18T17:54:43.90378234Z"
+    created: "2026-12-18T18:20:29.082915867Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 968a15cc07bd5b21861f4d81db81fc2ed667df56aca8df1b707ddc73ccdec766
     home: https://gravitee.io
@@ -87104,7 +87090,7 @@ entries:
     version: 4.6.22
   - apiVersion: v2
     appVersion: 4.6.21
-    created: "2026-12-18T17:54:43.901720329Z"
+    created: "2026-12-18T18:20:29.080803273Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c7ac30ceb4e2a4f9f7ee3ce6d15910b5ca6d30a2d1897207b9a2e9bf335b74f1
     home: https://gravitee.io
@@ -87124,7 +87110,7 @@ entries:
     version: 4.6.21
   - apiVersion: v2
     appVersion: 4.6.20
-    created: "2026-12-18T17:54:43.898732387Z"
+    created: "2026-12-18T18:20:29.07945593Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fe34afc8d41caa207aed110ca094ba22498dd1717fb25cb8d8bc3f62ee2e2466
     home: https://gravitee.io
@@ -87144,7 +87130,7 @@ entries:
     version: 4.6.20
   - apiVersion: v2
     appVersion: 4.6.19
-    created: "2026-12-18T17:54:43.895323596Z"
+    created: "2026-12-18T18:20:29.076867352Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3a9d471b551a3469a79eb4c201cc77d75a2df891440595c8f4ecd69de3c13f27
     home: https://gravitee.io
@@ -87164,7 +87150,7 @@ entries:
     version: 4.6.19
   - apiVersion: v2
     appVersion: 4.6.18
-    created: "2026-12-18T17:54:43.893585209Z"
+    created: "2026-12-18T18:20:29.07480454Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1d262d73eee6fa235f5234dc346546abe4a2008370e451ea7fb37afaa9423fc1
     home: https://gravitee.io
@@ -87184,7 +87170,7 @@ entries:
     version: 4.6.18
   - apiVersion: v2
     appVersion: 4.6.17
-    created: "2026-12-18T17:54:43.89185683Z"
+    created: "2026-12-18T18:20:29.073467087Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8fba39cc250d2d0eb40303dde5155102dfe426472653bfa5100c88bee27c3ac9
     home: https://gravitee.io
@@ -87204,7 +87190,7 @@ entries:
     version: 4.6.17
   - apiVersion: v2
     appVersion: 4.6.16
-    created: "2026-12-18T17:54:43.889956729Z"
+    created: "2026-12-18T18:20:29.07214597Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 13a7269f9b65398254c96de0ff848fe29c507b37102a9c402475923ebd42c45f
     home: https://gravitee.io
@@ -87224,7 +87210,7 @@ entries:
     version: 4.6.16
   - apiVersion: v2
     appVersion: 4.6.15
-    created: "2026-12-18T17:54:43.888244351Z"
+    created: "2026-12-18T18:20:29.0707611Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 185d8b425ec6d04dbbfd21b73cb86da1b79887767b2563d3cf71724f7f482a25
     home: https://gravitee.io
@@ -87244,7 +87230,7 @@ entries:
     version: 4.6.15
   - apiVersion: v2
     appVersion: 4.6.14
-    created: "2026-12-18T17:54:43.886469953Z"
+    created: "2026-12-18T18:20:29.068629075Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4a4b63461e34e13bdaa16ae4a41dc06511ab4598b216c510813d4aae918e2191
     home: https://gravitee.io
@@ -87264,7 +87250,7 @@ entries:
     version: 4.6.14
   - apiVersion: v2
     appVersion: 4.6.13
-    created: "2026-12-18T17:54:43.883723713Z"
+    created: "2026-12-18T18:20:29.067283617Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ab4a3c80d06d09eb25a32b5184044d0e3df49df177fae3e7e1e992919dfcf66e
     home: https://gravitee.io
@@ -87284,7 +87270,7 @@ entries:
     version: 4.6.13
   - apiVersion: v2
     appVersion: 4.6.12
-    created: "2026-12-18T17:54:43.881076861Z"
+    created: "2026-12-18T18:20:29.065934694Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3f615290631ad6f15f87797053eece5ebb41d911ff7edc8b94095725d08d6ad5
     home: https://gravitee.io
@@ -87304,7 +87290,7 @@ entries:
     version: 4.6.12
   - apiVersion: v2
     appVersion: 4.6.11
-    created: "2026-12-18T17:54:43.878434324Z"
+    created: "2026-12-18T18:20:29.064572942Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f78c3fbcaa1cf816680de994c22ece6d0f4a7739a14c9cbcaabffb8d8a363c9a
     home: https://gravitee.io
@@ -87324,7 +87310,7 @@ entries:
     version: 4.6.11
   - apiVersion: v2
     appVersion: 4.6.10
-    created: "2026-12-18T17:54:43.875797998Z"
+    created: "2026-12-18T18:20:29.062445039Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a1666c616e7151caa36fb2473fa2d4164de5ea050c6432a8abadbdb3e09ad28d
     home: https://gravitee.io
@@ -87344,7 +87330,7 @@ entries:
     version: 4.6.10
   - apiVersion: v2
     appVersion: 4.6.9
-    created: "2026-12-18T17:54:43.931508228Z"
+    created: "2026-12-18T18:20:29.103318863Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 406cd3134581ea8ef155985af9badf93cbf16727a721f87ee69dbd20aaa8fd61
     home: https://gravitee.io
@@ -87364,7 +87350,7 @@ entries:
     version: 4.6.9
   - apiVersion: v2
     appVersion: 4.6.8
-    created: "2026-12-18T17:54:43.929782106Z"
+    created: "2026-12-18T18:20:29.102065923Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d9ec0c38423768a4e720ef18eac12e39045de2acbbd9a2c92e7084487a19cb04
     home: https://gravitee.io
@@ -87384,7 +87370,7 @@ entries:
     version: 4.6.8
   - apiVersion: v2
     appVersion: 4.6.7
-    created: "2026-12-18T17:54:43.92803752Z"
+    created: "2026-12-18T18:20:29.100752262Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 86e12175941e80e6fb0d63a488b913bd1493c398acbb098d1e589a4977dba3d6
     home: https://gravitee.io
@@ -87404,7 +87390,7 @@ entries:
     version: 4.6.7
   - apiVersion: v2
     appVersion: 4.6.6
-    created: "2026-12-18T17:54:43.92569091Z"
+    created: "2026-12-18T18:20:29.098864575Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3cd57490b3836ffd1ff38e7a96386af293a4ad8d0c041209854781f10a8f7d59
     home: https://gravitee.io
@@ -87424,7 +87410,7 @@ entries:
     version: 4.6.6
   - apiVersion: v2
     appVersion: 4.6.5
-    created: "2026-12-18T17:54:43.923105801Z"
+    created: "2026-12-18T18:20:29.097631701Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 175d5161e8849a7ab67e878d9dbfc39b3c9e1baa91900638bae70b39caf279fd
     home: https://gravitee.io
@@ -87444,7 +87430,7 @@ entries:
     version: 4.6.5
   - apiVersion: v2
     appVersion: 4.6.4
-    created: "2026-12-18T17:54:43.921143624Z"
+    created: "2026-12-18T18:20:29.096387783Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a78c7d4fa2986048f132b72720cd707718a90834f5fb42aeefd9cab09e210c39
     home: https://gravitee.io
@@ -87464,7 +87450,7 @@ entries:
     version: 4.6.4
   - apiVersion: v2
     appVersion: 4.6.3
-    created: "2026-12-18T17:54:43.919421664Z"
+    created: "2026-12-18T18:20:29.095125832Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 27f9053945d2d0116551c543dd051153bee1af7ab7aa6988e0fd28d5bb7e14df
     home: https://gravitee.io
@@ -87484,7 +87470,7 @@ entries:
     version: 4.6.3
   - apiVersion: v2
     appVersion: 4.6.2
-    created: "2026-12-18T17:54:43.896933199Z"
+    created: "2026-12-18T18:20:29.078137338Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 28c3092ceba67a55443644b495f1ff8828cb603f9819733955e192a594db6ed2
     home: https://gravitee.io
@@ -87504,7 +87490,7 @@ entries:
     version: 4.6.2
   - apiVersion: v2
     appVersion: 4.6.1
-    created: "2026-12-18T17:54:43.873145646Z"
+    created: "2026-12-18T18:20:29.061117023Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 977302390ab21aab087d442d39c39663c7f84dc283aecf6ece006d8ffb7884a9
     home: https://gravitee.io
@@ -87524,7 +87510,7 @@ entries:
     version: 4.6.1
   - apiVersion: v2
     appVersion: 4.6.0
-    created: "2026-12-18T17:54:43.870681148Z"
+    created: "2026-12-18T18:20:29.059841087Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 336a161912df0fdbcf5279b0a70ee454d14dd37067dda8401acc0f36ebf9c8ea
     home: https://gravitee.io
@@ -87544,7 +87530,7 @@ entries:
     version: 4.6.0
   - apiVersion: v2
     appVersion: 4.6.0-alpha.1
-    created: "2026-12-18T17:54:43.868272375Z"
+    created: "2026-12-18T18:20:29.058515734Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1cb18bc6597bda80b44e627722b6cfdbfab39f47a309a572d60948ba3ecc2a70
     home: https://gravitee.io
@@ -87564,7 +87550,7 @@ entries:
     version: 4.6.0-alpha.1
   - apiVersion: v2
     appVersion: 4.5.28
-    created: "2026-12-18T17:54:43.844058136Z"
+    created: "2026-12-18T18:20:29.044381366Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 87e959913c85f01ce6f872e37ce57845b7a6213559ebf07f53a08d7d7a2c8a7b
     home: https://gravitee.io
@@ -87584,7 +87570,7 @@ entries:
     version: 4.5.28
   - apiVersion: v2
     appVersion: 4.5.27
-    created: "2026-12-18T17:54:43.841486595Z"
+    created: "2026-12-18T18:20:29.043136112Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b6225d96c3a19c2c1e6d5e08b58c382c756b495c2e6b84c3e604d4126cd269d4
     home: https://gravitee.io
@@ -87604,7 +87590,7 @@ entries:
     version: 4.5.27
   - apiVersion: v2
     appVersion: 4.5.26
-    created: "2026-12-18T17:54:43.838921968Z"
+    created: "2026-12-18T18:20:29.041879261Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 490971cce169f4edad5cf048062248ca9e491d66a717d284b99d31e8eca299e3
     home: https://gravitee.io
@@ -87624,7 +87610,7 @@ entries:
     version: 4.5.26
   - apiVersion: v2
     appVersion: 4.5.25
-    created: "2026-12-18T17:54:43.836420498Z"
+    created: "2026-12-18T18:20:29.040600369Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 388c22298ca139839cc258979b7da3e5de7fb84a9e5d9297109c94fb13045c2b
     home: https://gravitee.io
@@ -87644,7 +87630,7 @@ entries:
     version: 4.5.25
   - apiVersion: v2
     appVersion: 4.5.24
-    created: "2026-12-18T17:54:43.833832948Z"
+    created: "2026-12-18T18:20:29.038521526Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fe10cf43421a9b9e704c4fe23f06416763ad6f136bfbb89d99b5c1a88e5c59a1
     home: https://gravitee.io
@@ -87664,7 +87650,7 @@ entries:
     version: 4.5.24
   - apiVersion: v2
     appVersion: 4.5.23
-    created: "2026-12-18T17:54:43.830578415Z"
+    created: "2026-12-18T18:20:29.037297818Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4d1c03aae5ab9812c7c360fd74dc58dfa9d646e00ff61901901f0148cff32842
     home: https://gravitee.io
@@ -87684,7 +87670,7 @@ entries:
     version: 4.5.23
   - apiVersion: v2
     appVersion: 4.5.22
-    created: "2026-12-18T17:54:43.828894199Z"
+    created: "2026-12-18T18:20:29.036005341Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3a483e861f821ddc0a70f02a078a75782c4a058f6adcb02d06e8869c8b04a380
     home: https://gravitee.io
@@ -87704,7 +87690,7 @@ entries:
     version: 4.5.22
   - apiVersion: v2
     appVersion: 4.5.21
-    created: "2026-12-18T17:54:43.827246023Z"
+    created: "2026-12-18T18:20:29.034497097Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e500e5e8cc07e538207b227d52be97931c7e7766faf3a4d818745ef35f0dda77
     home: https://gravitee.io
@@ -87724,7 +87710,7 @@ entries:
     version: 4.5.21
   - apiVersion: v2
     appVersion: 4.5.20
-    created: "2026-12-18T17:54:43.825587815Z"
+    created: "2026-12-18T18:20:29.032514996Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5b73b61c4937f68834f6b26a18fbc665eebbb82884c69aed1457fe6da74c8e99
     home: https://gravitee.io
@@ -87744,7 +87730,7 @@ entries:
     version: 4.5.20
   - apiVersion: v2
     appVersion: 4.5.19
-    created: "2026-12-18T17:54:43.822415227Z"
+    created: "2026-12-18T18:20:29.030161974Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7276dedf0cb8813663ce89d6311bd17a99372e00985dccfc93f8e4920cfcdbcc
     home: https://gravitee.io
@@ -87764,7 +87750,7 @@ entries:
     version: 4.5.19
   - apiVersion: v2
     appVersion: 4.5.18
-    created: "2026-12-18T17:54:43.820728491Z"
+    created: "2026-12-18T18:20:29.028836346Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 238fe2b20aea866b04de839800182b28b8ce31a49a142a18c3b8436fc993c323
     home: https://gravitee.io
@@ -87784,7 +87770,7 @@ entries:
     version: 4.5.18
   - apiVersion: v2
     appVersion: 4.5.17
-    created: "2026-12-18T17:54:43.819103274Z"
+    created: "2026-12-18T18:20:29.026819372Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 190c7449f9fe10ffe79fd2fdfb80a1970e5b05ee0d81df1babee7277f835d8e3
     home: https://gravitee.io
@@ -87804,7 +87790,7 @@ entries:
     version: 4.5.17
   - apiVersion: v2
     appVersion: 4.5.16
-    created: "2026-12-18T17:54:43.817487536Z"
+    created: "2026-12-18T18:20:29.025614976Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 98688d5604e9c41d3808407a4879901d02962579ff9c1577e8d3f8b84eda5c0d
     home: https://gravitee.io
@@ -87824,7 +87810,7 @@ entries:
     version: 4.5.16
   - apiVersion: v2
     appVersion: 4.5.15
-    created: "2026-12-18T17:54:43.815827899Z"
+    created: "2026-12-18T18:20:29.024348988Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7286600fe355bc0d79749a4babef914402846145716aeebf691948fb65bc7e7e
     home: https://gravitee.io
@@ -87844,7 +87830,7 @@ entries:
     version: 4.5.15
   - apiVersion: v2
     appVersion: 4.5.14
-    created: "2026-12-18T17:54:43.814134776Z"
+    created: "2026-12-18T18:20:29.023044632Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 630de0c9a59f02face9eb65cc2828ef0bf4bf90b257b552e421e177b3b6e9a06
     home: https://gravitee.io
@@ -87864,7 +87850,7 @@ entries:
     version: 4.5.14
   - apiVersion: v2
     appVersion: 4.5.13
-    created: "2026-12-18T17:54:43.811513117Z"
+    created: "2026-12-18T18:20:29.021015137Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2e14ab5a6696d6ac9e124bfb57756901602d9e9430823546dc838a299fd5847d
     home: https://gravitee.io
@@ -87884,7 +87870,7 @@ entries:
     version: 4.5.13
   - apiVersion: v2
     appVersion: 4.5.12
-    created: "2026-12-18T17:54:43.809909975Z"
+    created: "2026-12-18T18:20:29.019817789Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d857a7b446bd1246262b994239175213b1aca1a2372e1938df3b41ec87d2484c
     home: https://gravitee.io
@@ -87904,7 +87890,7 @@ entries:
     version: 4.5.12
   - apiVersion: v2
     appVersion: 4.5.11
-    created: "2026-12-18T17:54:43.80835522Z"
+    created: "2026-12-18T18:20:29.018665121Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 1835f83ce308667f953ac0fbb7c9b59cd5156e5c846e110a4fef3e5b26d5b988
     home: https://gravitee.io
@@ -87924,7 +87910,7 @@ entries:
     version: 4.5.11
   - apiVersion: v2
     appVersion: 4.5.10
-    created: "2026-12-18T17:54:43.806808385Z"
+    created: "2026-12-18T18:20:29.017474299Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b9d0acc9e6abb053595173bd503861c01223fc204082f3e04719995fd2feb994
     home: https://gravitee.io
@@ -87944,7 +87930,7 @@ entries:
     version: 4.5.10
   - apiVersion: v2
     appVersion: 4.5.9
-    created: "2026-12-18T17:54:43.865864862Z"
+    created: "2026-12-18T18:20:29.056545393Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f213e0bb2d95e42ac2ad242ee108c1b180b9a77a6c39cdc9d362896ebe4d7516
     home: https://gravitee.io
@@ -87964,7 +87950,7 @@ entries:
     version: 4.5.9
   - apiVersion: v2
     appVersion: 4.5.8
-    created: "2026-12-18T17:54:43.863488831Z"
+    created: "2026-12-18T18:20:29.055385265Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 21fb556bbb537e568a48a413743c6a88cacba39fe63594323f8f8a123208baa8
     home: https://gravitee.io
@@ -87984,7 +87970,7 @@ entries:
     version: 4.5.8
   - apiVersion: v2
     appVersion: 4.5.7
-    created: "2026-12-18T17:54:43.861065019Z"
+    created: "2026-12-18T18:20:29.054254165Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e9c89fc64e97d52f5f2b4fd6032719470f2ce0b46a20f98e392d2ea557f06489
     home: https://gravitee.io
@@ -88004,7 +87990,7 @@ entries:
     version: 4.5.7
   - apiVersion: v2
     appVersion: 4.5.6
-    created: "2026-12-18T17:54:43.857917216Z"
+    created: "2026-12-18T18:20:29.052993637Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3da83b4832ca6a4dab60415d5172c1e9948e9e79e6799ba3fa98d07ecbcfabca
     home: https://gravitee.io
@@ -88024,7 +88010,7 @@ entries:
     version: 4.5.6
   - apiVersion: v2
     appVersion: 4.5.6-alpha.2
-    created: "2026-12-18T17:54:43.855571316Z"
+    created: "2026-12-18T18:20:29.051042712Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0feea72eb7dab540ad0b0c6813cd53532ce61b8382cdc4c2817e6b5c26b01c3d
     home: https://gravitee.io
@@ -88044,7 +88030,7 @@ entries:
     version: 4.5.6-alpha.2
   - apiVersion: v2
     appVersion: 4.5.6-alpha.1
-    created: "2026-12-18T17:54:43.853247342Z"
+    created: "2026-12-18T18:20:29.049904801Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 337b752723ce5662e0822c2912986d4b12295d4d55f8353b2f8b4e8dcf71a0a6
     home: https://gravitee.io
@@ -88064,7 +88050,7 @@ entries:
     version: 4.5.6-alpha.1
   - apiVersion: v2
     appVersion: 4.5.5
-    created: "2026-12-18T17:54:43.850958694Z"
+    created: "2026-12-18T18:20:29.048737048Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d8c08309d4c6e58cbc4a8159546b465e1af6c73ee7c57afdb11a1c48b982b6c3
     home: https://gravitee.io
@@ -88084,7 +88070,7 @@ entries:
     version: 4.5.5
   - apiVersion: v2
     appVersion: 4.5.4
-    created: "2026-12-18T17:54:43.848643042Z"
+    created: "2026-12-18T18:20:29.047597734Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4e0502e6becb7fb637133cd4998d1b014b8c274b56bb4a6cee7e58f2b3823cf4
     home: https://gravitee.io
@@ -88104,7 +88090,7 @@ entries:
     version: 4.5.4
   - apiVersion: v2
     appVersion: 4.5.3
-    created: "2026-12-18T17:54:43.846321882Z"
+    created: "2026-12-18T18:20:29.046379957Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e0ba669f466d7a00d1a86fa5217b88bb26fbb815d98a58369a8f702f4dd374f6
     home: https://gravitee.io
@@ -88124,7 +88110,7 @@ entries:
     version: 4.5.3
   - apiVersion: v2
     appVersion: 4.5.2
-    created: "2026-12-18T17:54:43.823903716Z"
+    created: "2026-12-18T18:20:29.031256393Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d2654ef59061e571148f9b90a36e43ab37d9db19127761adfbcca21d0d007035
     home: https://gravitee.io
@@ -88144,7 +88130,7 @@ entries:
     version: 4.5.2
   - apiVersion: v2
     appVersion: 4.5.1
-    created: "2026-12-18T17:54:43.805223924Z"
+    created: "2026-12-18T18:20:29.015603816Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 92ffaeb6a8c3d4ab12b351e8540ae0ff6af5d7f979bb37058cf8b19c48da2333
     home: https://gravitee.io
@@ -88164,7 +88150,7 @@ entries:
     version: 4.5.1
   - apiVersion: v2
     appVersion: 4.5.0
-    created: "2026-12-18T17:54:43.803776668Z"
+    created: "2026-12-18T18:20:29.014489445Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4ccab23443584490683bd6549249596542c69933e6448667e2ba18df677f77ce
     home: https://gravitee.io
@@ -88184,7 +88170,7 @@ entries:
     version: 4.5.0
   - apiVersion: v2
     appVersion: 4.4.32
-    created: "2026-12-18T17:54:43.792987353Z"
+    created: "2026-12-18T18:20:29.006721631Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 09900db70293183da051976e606a774c90b4cabcfa264fa4dc4f6fc3b81207e3
     home: https://gravitee.io
@@ -88204,7 +88190,7 @@ entries:
     version: 4.4.32
   - apiVersion: v2
     appVersion: 4.4.31
-    created: "2026-12-18T17:54:43.791582171Z"
+    created: "2026-12-18T18:20:29.005635099Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f131b84d7cf9e666975001e1365b2d10c27cb19b2422c8d484e084710982a2c9
     home: https://gravitee.io
@@ -88224,7 +88210,7 @@ entries:
     version: 4.4.31
   - apiVersion: v2
     appVersion: 4.4.30
-    created: "2026-12-18T17:54:43.790181189Z"
+    created: "2026-12-18T18:20:29.003888176Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0bd2318b96fd852285a68227fb768953178fd6a7c382e1332b762efb48245619
     home: https://gravitee.io
@@ -88244,7 +88230,7 @@ entries:
     version: 4.4.30
   - apiVersion: v2
     appVersion: 4.4.29
-    created: "2026-12-18T17:54:43.787410798Z"
+    created: "2026-12-18T18:20:29.001903628Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6ea17cf19e3136ef1ca208dec077089639fa77c4b29c6feed8d8f09e3c24c2f8
     home: https://gravitee.io
@@ -88264,7 +88250,7 @@ entries:
     version: 4.4.29
   - apiVersion: v2
     appVersion: 4.4.28
-    created: "2026-12-18T17:54:43.785878376Z"
+    created: "2026-12-18T18:20:29.00087671Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 48cdf7cbcfe57664dbb3d1e60dd4d4bb79b10cfd789cfbaca9646664e21d1ead
     home: https://gravitee.io
@@ -88284,7 +88270,7 @@ entries:
     version: 4.4.28
   - apiVersion: v2
     appVersion: 4.4.27
-    created: "2026-12-18T17:54:43.784219445Z"
+    created: "2026-12-18T18:20:28.999799374Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c61e363f48ed1271e1b4f3b1ef4f11922ad3949e1f43fae6861e827d117f3387
     home: https://gravitee.io
@@ -88304,7 +88290,7 @@ entries:
     version: 4.4.27
   - apiVersion: v2
     appVersion: 4.4.26
-    created: "2026-12-18T17:54:43.782037652Z"
+    created: "2026-12-18T18:20:28.998011001Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0b56859344f977c55d088c50cb3525f214bd8ddaf7c16be50abd5c1f015e328d
     home: https://gravitee.io
@@ -88324,7 +88310,7 @@ entries:
     version: 4.4.26
   - apiVersion: v2
     appVersion: 4.4.25
-    created: "2026-12-18T17:54:43.78060779Z"
+    created: "2026-12-18T18:20:28.996948643Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 07d7d6aff0f6c45794db9160140ded2797d821531def2b36cd7ac06145ec6aec
     home: https://gravitee.io
@@ -88344,7 +88330,7 @@ entries:
     version: 4.4.25
   - apiVersion: v2
     appVersion: 4.4.24
-    created: "2026-12-18T17:54:43.779163668Z"
+    created: "2026-12-18T18:20:28.995889707Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b02805b7c91b3c835891223eb4b59dbc87340d1b6cbdd4980d11845095ac4e22
     home: https://gravitee.io
@@ -88364,7 +88350,7 @@ entries:
     version: 4.4.24
   - apiVersion: v2
     appVersion: 4.4.23
-    created: "2026-12-18T17:54:43.777228746Z"
+    created: "2026-12-18T18:20:28.994849152Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5a61dc82cf31e1d03f1357fc67ff3e5e8ae365a1bc0b096b1c7bdc523cde85a7
     home: https://gravitee.io
@@ -88384,7 +88370,7 @@ entries:
     version: 4.4.23
   - apiVersion: v2
     appVersion: 4.4.22
-    created: "2026-12-18T17:54:43.775501306Z"
+    created: "2026-12-18T18:20:28.993769447Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 8674439d2b265c8506f93838c01bb61dd59ad9a5e49289b52ee6361810a5dfae
     home: https://gravitee.io
@@ -88404,7 +88390,7 @@ entries:
     version: 4.4.22
   - apiVersion: v2
     appVersion: 4.4.21
-    created: "2026-12-18T17:54:43.773252402Z"
+    created: "2026-12-18T18:20:28.991969918Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 88da6617cfe99004d7ea31fa7804622b0857f3b5eee91f20459b6cec91bd171c
     home: https://gravitee.io
@@ -88424,7 +88410,7 @@ entries:
     version: 4.4.21
   - apiVersion: v2
     appVersion: 4.4.20
-    created: "2026-12-18T17:54:43.771845453Z"
+    created: "2026-12-18T18:20:28.990948523Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 47bbc8dce44f4807c405cf23ef7af02238b07846b4e9665624008d1bd095cbfe
     home: https://gravitee.io
@@ -88444,7 +88430,7 @@ entries:
     version: 4.4.20
   - apiVersion: v2
     appVersion: 4.4.19
-    created: "2026-12-18T17:54:43.769153654Z"
+    created: "2026-12-18T18:20:28.988936084Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c8e42271d735bed57d3206c624d79a496a75793c50ed5a0fbe6a988db5b1b68f
     home: https://gravitee.io
@@ -88464,7 +88450,7 @@ entries:
     version: 4.4.19
   - apiVersion: v2
     appVersion: 4.4.18
-    created: "2026-12-18T17:54:43.767636267Z"
+    created: "2026-12-18T18:20:28.987870772Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 27903c68e87622503230ca5ce44c8ea19c05b29f5d279d7aad3bbeba8cca850d
     home: https://gravitee.io
@@ -88484,7 +88470,7 @@ entries:
     version: 4.4.18
   - apiVersion: v2
     appVersion: 4.4.17
-    created: "2026-12-18T17:54:43.766245732Z"
+    created: "2026-12-18T18:20:28.985980775Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 005d4c3e7bd29d62ac485d7aa67d000e8cd94541c39837493e5fc495c7aff87a
     home: https://gravitee.io
@@ -88504,7 +88490,7 @@ entries:
     version: 4.4.17
   - apiVersion: v2
     appVersion: 4.4.16
-    created: "2026-12-18T17:54:43.764934028Z"
+    created: "2026-12-18T18:20:28.984967199Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5f2f11349b483c273cc4ebeb6a38f5f67df86fab82d7a4fba19144f5987c5c25
     home: https://gravitee.io
@@ -88524,7 +88510,7 @@ entries:
     version: 4.4.16
   - apiVersion: v2
     appVersion: 4.4.15
-    created: "2026-12-18T17:54:43.763606377Z"
+    created: "2026-12-18T18:20:28.983951853Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 80931207fdfede1429c53a1f7009140d337b86039dcc812b778775832bc86086
     home: https://gravitee.io
@@ -88544,7 +88530,7 @@ entries:
     version: 4.4.15
   - apiVersion: v2
     appVersion: 4.4.14
-    created: "2026-12-18T17:54:43.76223975Z"
+    created: "2026-12-18T18:20:28.982955377Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: afdc6d58e9ce49d40cb1020100efeb8f9129979176ad0aa1fd2e1c1338b8ad17
     home: https://gravitee.io
@@ -88564,7 +88550,7 @@ entries:
     version: 4.4.14
   - apiVersion: v2
     appVersion: 4.4.13
-    created: "2026-12-18T17:54:43.760931503Z"
+    created: "2026-12-18T18:20:28.981931686Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: d8800985e65ed9d6741a18d9a4e1332967cfb5a16ad1d4f32ff882665aef4d1c
     home: https://gravitee.io
@@ -88584,7 +88570,7 @@ entries:
     version: 4.4.13
   - apiVersion: v2
     appVersion: 4.4.12
-    created: "2026-12-18T17:54:43.759619125Z"
+    created: "2026-12-18T18:20:28.980192407Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 16fd4c772be3dedf0a9a4c2bbc34f878964db57bfbd44caa27c564765f89eaae
     home: https://gravitee.io
@@ -88604,7 +88590,7 @@ entries:
     version: 4.4.12
   - apiVersion: v2
     appVersion: 4.4.11
-    created: "2026-12-18T17:54:43.758276894Z"
+    created: "2026-12-18T18:20:28.979144667Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 78116bd5c028760c58ae93fc0f71c1f7ceec82d5ce286ad6d0878d38ce46193d
     home: https://gravitee.io
@@ -88624,7 +88610,7 @@ entries:
     version: 4.4.11
   - apiVersion: v2
     appVersion: 4.4.10
-    created: "2026-12-18T17:54:43.75625853Z"
+    created: "2026-12-18T18:20:28.978159925Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6de5611880682e381cfebf52a589caba9631a63ff8014cab339993da6de02616
     home: https://gravitee.io
@@ -88644,7 +88630,7 @@ entries:
     version: 4.4.10
   - apiVersion: v2
     appVersion: 4.4.9
-    created: "2026-12-18T17:54:43.802289965Z"
+    created: "2026-12-18T18:20:29.013356068Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 4e6a8d71811ca32a741b73821b84a7de116b0d93aacf344e3e2ae3a07d165202
     home: https://gravitee.io
@@ -88664,7 +88650,7 @@ entries:
     version: 4.4.9
   - apiVersion: v2
     appVersion: 4.4.8
-    created: "2026-12-18T17:54:43.800966667Z"
+    created: "2026-12-18T18:20:29.012394099Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3bf1b9f06c29b44aa7946e7c1ef1bdd38f417acb0abb75ffd3d92cb608c95445
     home: https://gravitee.io
@@ -88684,7 +88670,7 @@ entries:
     version: 4.4.8
   - apiVersion: v2
     appVersion: 4.4.7
-    created: "2026-12-18T17:54:43.799645885Z"
+    created: "2026-12-18T18:20:29.011360064Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 061f47a621bed649df22dbb228721a284367f6e3f8f3daac87e31879b158e2f2
     home: https://gravitee.io
@@ -88704,7 +88690,7 @@ entries:
     version: 4.4.7
   - apiVersion: v2
     appVersion: 4.4.6
-    created: "2026-12-18T17:54:43.798290425Z"
+    created: "2026-12-18T18:20:29.009654476Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 2a9757a021b5734b814ca09792dc6fcca2028eef1a6d296221a25366bfd0da95
     home: https://gravitee.io
@@ -88724,7 +88710,7 @@ entries:
     version: 4.4.6
   - apiVersion: v2
     appVersion: 4.4.5
-    created: "2026-12-18T17:54:43.796984978Z"
+    created: "2026-12-18T18:20:29.008691321Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f5ef9e13a6989eb341dd99bd58cab4028534ed0ff97a90df79827273c26735cf
     home: https://gravitee.io
@@ -88744,7 +88730,7 @@ entries:
     version: 4.4.5
   - apiVersion: v2
     appVersion: 4.4.4
-    created: "2026-12-18T17:54:43.795480893Z"
+    created: "2026-12-18T18:20:29.007697667Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0d60f9a72188412e2dcc85862bfd097fc69d238d5ce7a3eddf400ee05cc277fa
     home: https://gravitee.io
@@ -88764,7 +88750,7 @@ entries:
     version: 4.4.4
   - apiVersion: v2
     appVersion: 4.4.3
-    created: "2026-12-18T17:54:43.78880414Z"
+    created: "2026-12-18T18:20:29.002847668Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 9901174daaeac78fa736d23da1d47f5e8ea8bad62988bfbb16118710a1b05027
     home: https://gravitee.io
@@ -88784,7 +88770,7 @@ entries:
     version: 4.4.3
   - apiVersion: v2
     appVersion: 4.4.2
-    created: "2026-12-18T17:54:43.770488911Z"
+    created: "2026-12-18T18:20:28.989884053Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 946da69519642e261e8a0163e9ae747e0363cc6d3d168832f07705f394191913
     home: https://gravitee.io
@@ -88804,7 +88790,7 @@ entries:
     version: 4.4.2
   - apiVersion: v2
     appVersion: 4.4.1
-    created: "2026-12-18T17:54:43.753919459Z"
+    created: "2026-12-18T18:20:28.977205929Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7d47c10f522b127a165533740bb9394b850ab54046e6415380e892000e332076
     home: https://gravitee.io
@@ -88824,7 +88810,7 @@ entries:
     version: 4.4.1
   - apiVersion: v2
     appVersion: 4.4.0
-    created: "2026-12-18T17:54:43.751890151Z"
+    created: "2026-12-18T18:20:28.976078571Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: fbec61b0ae2e1824cbabe922ecc468f3597747e938c337665448f84cc3ffb3ee
     home: https://gravitee.io
@@ -88844,7 +88830,7 @@ entries:
     version: 4.4.0
   - apiVersion: v2
     appVersion: 4.3.27
-    created: "2026-12-18T17:54:43.746837016Z"
+    created: "2026-12-18T18:20:28.972952403Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3a469365488ab25d84de7565f5eb33f096ec41e754b1dbfcbc0b98710eab6730
     home: https://gravitee.io
@@ -88864,7 +88850,7 @@ entries:
     version: 4.3.27
   - apiVersion: v2
     appVersion: 4.3.26
-    created: "2026-12-18T17:54:43.745185655Z"
+    created: "2026-12-18T18:20:28.972168538Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 9b665c9ba27b223732e00063e01aa8f79ad41a5e9a0d6e2296034f79eaab1264
     home: https://gravitee.io
@@ -88884,7 +88870,7 @@ entries:
     version: 4.3.26
   - apiVersion: v2
     appVersion: 4.3.25
-    created: "2026-12-18T17:54:43.743478269Z"
+    created: "2026-12-18T18:20:28.971263678Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e130ca4238458ba821c56fc9c44081d3807f11bcf339a39aad66ca68fdf7dacc
     home: https://gravitee.io
@@ -88904,7 +88890,7 @@ entries:
     version: 4.3.25
   - apiVersion: v2
     appVersion: 4.3.24
-    created: "2026-12-18T17:54:43.741756902Z"
+    created: "2026-12-18T18:20:28.969714551Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 062820f7090edfdc5d40ac8955573cad9e50a9ef55564c7c96e691993f0d2fa2
     home: https://gravitee.io
@@ -88924,7 +88910,7 @@ entries:
     version: 4.3.24
   - apiVersion: v2
     appVersion: 4.3.23
-    created: "2026-12-18T17:54:43.740030807Z"
+    created: "2026-12-18T18:20:28.968900058Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: df2feda2047d5c4b3a0ce69b651b00acd66c3760e4c271cadaffbc6f0f2612d3
     home: https://gravitee.io
@@ -88944,7 +88930,7 @@ entries:
     version: 4.3.23
   - apiVersion: v2
     appVersion: 4.3.22
-    created: "2026-12-18T17:54:43.738233901Z"
+    created: "2026-12-18T18:20:28.968112791Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: b323787ef0806a436adda22c9e19d5ddeaaaeffd902af97663b1fac5217257cf
     home: https://gravitee.io
@@ -88964,7 +88950,7 @@ entries:
     version: 4.3.22
   - apiVersion: v2
     appVersion: 4.3.21
-    created: "2026-12-18T17:54:43.736461613Z"
+    created: "2026-12-18T18:20:28.967264331Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 086f7c70495105dcf13d4fe312162edc02d093b6d7ca5a33c03ac5012c12f597
     home: https://gravitee.io
@@ -88984,7 +88970,7 @@ entries:
     version: 4.3.21
   - apiVersion: v2
     appVersion: 4.3.20
-    created: "2026-12-18T17:54:43.73477513Z"
+    created: "2026-12-18T18:20:28.966493821Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6dacbd23b62534581ce6ed53d5a676dd17850af7ac71317ae1505fe7fcd54b88
     home: https://gravitee.io
@@ -89004,7 +88990,7 @@ entries:
     version: 4.3.20
   - apiVersion: v2
     appVersion: 4.3.19
-    created: "2026-12-18T17:54:43.733139294Z"
+    created: "2026-12-18T18:20:28.965684255Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c5ce2c7d7539521925957d70f1d6cd91f40f9572c16116bca60ab1e155528f4b
     home: https://gravitee.io
@@ -89024,7 +89010,7 @@ entries:
     version: 4.3.19
   - apiVersion: v2
     appVersion: 4.3.18
-    created: "2026-12-18T17:54:43.730962706Z"
+    created: "2026-12-18T18:20:28.964085361Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6dff97d1d062b1fc635294f77fbcd7fa50c3adee41dbf816e980c4e217243097
     home: https://gravitee.io
@@ -89044,7 +89030,7 @@ entries:
     version: 4.3.18
   - apiVersion: v2
     appVersion: 4.3.17
-    created: "2026-12-18T17:54:43.729890016Z"
+    created: "2026-12-18T18:20:28.963281648Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7fabe2324cb97c38d16d154ee861780aec4234d41d189288047762c639fa6e5e
     home: https://gravitee.io
@@ -89064,7 +89050,7 @@ entries:
     version: 4.3.17
   - apiVersion: v2
     appVersion: 4.3.16
-    created: "2026-12-18T17:54:43.728805816Z"
+    created: "2026-12-18T18:20:28.962502301Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 66b7f86faeb01dd475a328c94515b2bf30a38e1cf898b15976924f4ad5a15daf
     home: https://gravitee.io
@@ -89084,7 +89070,7 @@ entries:
     version: 4.3.16
   - apiVersion: v2
     appVersion: 4.3.15
-    created: "2026-12-18T17:54:43.72763346Z"
+    created: "2026-12-18T18:20:28.961717797Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: a04e9a6f35b5dd7e2330415f59bed7fbe2a8063ecef1333d5b4ce8a2c4797d5a
     home: https://gravitee.io
@@ -89104,7 +89090,7 @@ entries:
     version: 4.3.15
   - apiVersion: v2
     appVersion: 4.3.14
-    created: "2026-12-18T17:54:43.726560772Z"
+    created: "2026-12-18T18:20:28.960916287Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0bb6a3b29e84c8fbd650f1b6046599cbb51dcf306658f73e6f7cc2d57c9f3f4e
     home: https://gravitee.io
@@ -89124,7 +89110,7 @@ entries:
     version: 4.3.14
   - apiVersion: v2
     appVersion: 4.3.13
-    created: "2026-12-18T17:54:43.725511059Z"
+    created: "2026-12-18T18:20:28.960140894Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: e441be4700e8337608f0614e23d2cc926b7ef7ac609a9f49a604e3e71c4d3b81
     home: https://gravitee.io
@@ -89144,7 +89130,7 @@ entries:
     version: 4.3.13
   - apiVersion: v2
     appVersion: 4.3.12
-    created: "2026-12-18T17:54:43.724054975Z"
+    created: "2026-12-18T18:20:28.95855788Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 93f4a2fc5f38b4abb13dec9c13733ee9b6daf94d252dee60888eff2c703d1c20
     home: https://gravitee.io
@@ -89164,7 +89150,7 @@ entries:
     version: 4.3.12
   - apiVersion: v2
     appVersion: 4.3.11
-    created: "2026-12-18T17:54:43.722561776Z"
+    created: "2026-12-18T18:20:28.957736452Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ee92fabff410eda42ea18e33bb7e85d1c679ae9e4c0a62a6374e0dd46fe10fbc
     home: https://gravitee.io
@@ -89184,7 +89170,7 @@ entries:
     version: 4.3.11
   - apiVersion: v2
     appVersion: 4.3.10
-    created: "2026-12-18T17:54:43.721502729Z"
+    created: "2026-12-18T18:20:28.956947804Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: f726099cd68e2b1d11d2047661365f4af0c505dbbf8d92a7cbf688ad51786f36
     home: https://gravitee.io
@@ -89204,7 +89190,7 @@ entries:
     version: 4.3.10
   - apiVersion: v2
     appVersion: 4.3.9
-    created: "2026-12-18T17:54:43.749851803Z"
+    created: "2026-12-18T18:20:28.974446693Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c355345e668629b568b32fcdb04946c86cda3a25ee23ece5011c2076af2a7abe
     home: https://gravitee.io
@@ -89224,7 +89210,7 @@ entries:
     version: 4.3.9
   - apiVersion: v2
     appVersion: 4.3.8
-    created: "2026-12-18T17:54:43.748188184Z"
+    created: "2026-12-18T18:20:28.973696642Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3a7337198b9f91832917b4c556fc0206f53ea053ba7cbb7b57e3e43292845710
     home: https://gravitee.io
@@ -89244,7 +89230,7 @@ entries:
     version: 4.3.8
   - apiVersion: v2
     appVersion: 0.13.1
-    created: "2026-12-18T17:54:43.286777608Z"
+    created: "2026-12-18T18:20:28.697880109Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: dbf1beb9637784129dd1ed61db8e124a30966dc8c2268c4eca1662b6c8b22383
     home: https://gravitee.io
@@ -89264,7 +89250,7 @@ entries:
     version: 0.13.1
   - apiVersion: v2
     appVersion: 0.13.0
-    created: "2026-12-18T17:54:43.284990419Z"
+    created: "2026-12-18T18:20:28.697088833Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 7c54a021d404edbd9981d027582e36a79791c02ca9c12741ddc3b6a8fa0f63bd
     home: https://gravitee.io
@@ -89284,7 +89270,7 @@ entries:
     version: 0.13.0
   - apiVersion: v2
     appVersion: 0.12.1
-    created: "2026-12-18T17:54:43.283191521Z"
+    created: "2026-12-18T18:20:28.696278123Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 36428d123d26309c02ae3bb103afd755fd9512d800a24386c924847ee5efca34
     home: https://gravitee.io
@@ -89304,7 +89290,7 @@ entries:
     version: 0.12.1
   - apiVersion: v2
     appVersion: 0.12.0
-    created: "2026-12-18T17:54:43.28164564Z"
+    created: "2026-12-18T18:20:28.695560179Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 675005bc054a5873ff45049a4a40e00933dbc73da690be9bf52c45f26440230d
     home: https://gravitee.io
@@ -89324,7 +89310,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 0.11.0
-    created: "2026-12-18T17:54:43.280084988Z"
+    created: "2026-12-18T18:20:28.694814559Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 57d63925c2853d0a88991b6bc001e8293636f55dfcff26586cb1a95ef4090616
     home: https://gravitee.io
@@ -89344,7 +89330,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 0.10.0
-    created: "2026-12-18T17:54:43.278708493Z"
+    created: "2026-12-18T18:20:28.693985507Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 84da2c807b35787a7de6fd10199fadd47a9fe72de9ba3ef30fa02148ec33834a
     home: https://gravitee.io
@@ -89364,7 +89350,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-18T17:54:43.297904723Z"
+    created: "2026-12-18T18:20:28.703344002Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 3ca7d469b2b085562205e463b817cb7ca747dbc699b0b9cec0baa538ef376a6a
     home: https://gravitee.io
@@ -89384,7 +89370,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 0.8.4
-    created: "2026-12-18T17:54:43.296514254Z"
+    created: "2026-12-18T18:20:28.702739238Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 664263690174c4a1e337832fd25fa3e04ece22d454220dad0c91341f29c93fd9
     home: https://gravitee.io
@@ -89404,7 +89390,7 @@ entries:
     version: 0.8.4
   - apiVersion: v2
     appVersion: 0.8.3
-    created: "2026-12-18T17:54:43.295183878Z"
+    created: "2026-12-18T18:20:28.702297745Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: ce7a8d7c7a2fe6b94f3ac219f883a9dd48fc885072639d13affba24613ce70c3
     home: https://gravitee.io
@@ -89424,7 +89410,7 @@ entries:
     version: 0.8.3
   - apiVersion: v2
     appVersion: 0.8.2
-    created: "2026-12-18T17:54:43.293896925Z"
+    created: "2026-12-18T18:20:28.701836319Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: c9a803e60034224e1a919ed78d63d130c5bac2e3b037312ab34e8a3017ad663f
     home: https://gravitee.io
@@ -89444,7 +89430,7 @@ entries:
     version: 0.8.2
   - apiVersion: v2
     appVersion: 0.8.1
-    created: "2026-12-18T17:54:43.292844621Z"
+    created: "2026-12-18T18:20:28.701347594Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 5ec0c457f49935120e802ab53f9bf918cdc90a18a6468103628f70e402f18734
     home: https://gravitee.io
@@ -89464,7 +89450,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-18T17:54:43.291773553Z"
+    created: "2026-12-18T18:20:28.700856826Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: dd028c6fe04e86d8f98f533d557977e252c7451f2d81f115c72de328945cffab
     home: https://gravitee.io
@@ -89484,7 +89470,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-18T17:54:43.290698084Z"
+    created: "2026-12-18T18:20:28.700418092Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 385e31de1797942328ec9fbef4ab5a60fa030e7b90d43ffed5687b7cbc1aea1a
     home: https://gravitee.io
@@ -89504,7 +89490,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-18T17:54:43.289640462Z"
+    created: "2026-12-18T18:20:28.699948657Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6b0d66865fac855a4fa3d9444b8b2275f262c5f98f89695164b67193db36783b
     home: https://gravitee.io
@@ -89524,7 +89510,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.5.1
-    created: "2026-12-18T17:54:43.288612835Z"
+    created: "2026-12-18T18:20:28.699399325Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 6c68cf1ae22fa0055ae56831ba2f272fcf82001c0517b704ff8024a8f68c202b
     home: https://gravitee.io
@@ -89544,7 +89530,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-18T17:54:43.287703597Z"
+    created: "2026-12-18T18:20:28.698480586Z"
     description: The Gravitee Kubernetes Operator Helm Chart
     digest: 0abe9d920aaa0bc0d6710a9b8dffd822a6dc31c1857d635a880dc2ba6776394a
     home: https://gravitee.io
@@ -89562,4 +89548,4 @@ entries:
     urls:
     - https://helm.gravitee.io/helm/gko/gko-0.5.0.tgz
     version: 0.5.0
-generated: "2026-12-18T17:54:00.508001952Z"
+generated: "2026-12-18T18:20:28.692170595Z"
